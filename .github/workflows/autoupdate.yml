@@ -39,6 +39,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # 최근 성공 200회 실행: 중앙값 15분, p90 27분, p99 38분, 최대 38분. 이전 관측 최대 43분.
+    # 60분 = 최대치의 약 1.4배. 멈춘 실행이 concurrency 대기열(cancel-in-progress: false)을 막는 시간을 제한한다.
+    timeout-minutes: 60
     env:
       TZ: Asia/Seoul          # 보드 타임스탬프를 한국시간(KST)으로 (datetime.now)
     steps:
@@ -50,8 +53,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: 'pip'                                  # pip 캐시로 kiwipiepy 등 재설치 시간 단축
-          cache-dependency-path: pipeline/requirements.txt
+
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          enable-cache: true                            # uv 캐시로 kiwipiepy 등 재설치 시간 단축
+          cache-dependency-glob: pipeline/requirements.txt
+          ignore-nothing-to-cache: true                 # skip_fetch 때 설치를 생략해도 캐시 저장 단계가 실패하지 않게
 
       - uses: actions/setup-node@v4
         with:
@@ -62,10 +69,9 @@ jobs:
       - name: Install python deps
         run: |
           if [ -n "${{ (github.event_name == 'workflow_dispatch' && inputs.skip_fetch) && '1' || '' }}" ]; then
-            mkdir -p ~/.cache/pip                        # 캐시 저장 단계 에러 방지(설치 생략 시 폴더 보장)
             echo "skip_fetch → 의존성 설치 생략"
           else
-            pip install -r pipeline/requirements.txt
+            uv pip install --system -r pipeline/requirements.txt
           fi
 
       - name: Verify board offline
