@@ -20,7 +20,8 @@ preserve_recovery() {
 
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-git add -A
+# --sparse: sparse-checkout에서 뺀 legacy/에 새 사본이 생겨도 add가 실패하지 않고 커밋에 넣는다.
+git add -A --sparse
 if git diff --cached --quiet; then
   echo "변경 없음 — 커밋 생략"
   exit 0
