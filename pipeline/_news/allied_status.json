@@ -1,20 +1,23 @@
 {
-  "attempted_at": "2026-12-24T16:09:31.236381+00:00",
-  "requests": 115,
+  "attempted_at": "2026-12-24T17:10:49.024701+00:00",
+  "requests": 65,
   "max_requests": 160,
   "sources": {
     "naver": {
-      "requests": 23,
+      "requests": 24,
       "status": "ok",
       "http_status": 200
     },
     "google": {
-      "requests": 81,
-      "status": "ok",
-      "http_status": 200
+      "requests": 31,
+      "status": "rate_limited",
+      "http_status": 429,
+      "retry_after": null,
+      "backoff": "stop_for_run",
+      "errors": 1
     },
     "metadata": {
-      "requests": 11,
+      "requests": 10,
       "status": "ok",
       "http_status": 200,
       "errors": 7,
@@ -127,7 +130,7 @@
       "source": "google",
       "query": "대한약사회",
       "status": "ok",
-      "count": 94
+      "count": 93
     },
     {
       "source": "naver",
@@ -206,8 +209,7 @@
     {
       "source": "google",
       "query": "비대면진료 약국",
-      "status": "ok",
-      "count": 78
+      "status": "rate_limited"
     },
     {
       "source": "naver",
@@ -224,12 +226,6 @@
       "count": 100
     },
     {
-      "source": "google",
-      "query": "정신건강사회복지사",
-      "status": "ok",
-      "count": 4
-    },
-    {
       "source": "naver",
       "query": "정신건강사회복지사",
       "page": 1,
@@ -244,15 +240,16 @@
       "count": 100
     },
     {
-      "source": "google",
+      "source": "naver",
       "query": "비대면진료 플랫폼 약 배송",
+      "page": 1,
       "status": "ok",
-      "count": 36
+      "count": 100
     },
     {
       "source": "naver",
       "query": "비대면진료 플랫폼 약 배송",
-      "page": 1,
+      "page": 2,
       "status": "ok",
       "count": 100
     }
@@ -323,17 +320,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "미래에셋생명 사내 '마음충전소' 운영, 뇌파 측정부터 1:1 맞춤 상담까지",
-      "desc": "미래에셋생명 사내 '마음충전소' 운영, 뇌파 측정부터 1:1 맞춤 상담까지 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81V1RTTWxFQ01HR2dzeU9VTmE3NW1DMEdKTTJaY3Z6XzdJQTE4Z0RGVWQwNmttSXZCYXgzTmRyT1VfZTlDeGk5bGJ6elpZZWkzbkgyNm1sZE9sa1lLSTJNdGtkSUVDNWhTUkNrUV9ORWVhRVE?oc=5",
+      "title": "익산시, 위기청소년 찾아가는 맞춤형 지원…건강한 성장 돕는다",
+      "desc": "익산시, 위기청소년 찾아가는 맞춤형 지원…건강한 성장 돕는다 더펜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ILUhlY3B0dDlCci15V1JZWjhrd0VTdjFkYjdFek92ekJsMjJITU9zTkVZVnRoZFA0anRVSm9HWFhPSkdNR1A4Y3R1QVphbzBLTENTTW8weUs0VHJQVmR5SGZfMA?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "익산시, 위기청소년 찾아가는 맞춤형 지원…건강한 성장 돕는다",
-      "desc": "익산시, 위기청소년 찾아가는 맞춤형 지원…건강한 성장 돕는다 더펜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ILUhlY3B0dDlCci15V1JZWjhrd0VTdjFkYjdFek92ekJsMjJITU9zTkVZVnRoZFA0anRVSm9HWFhPSkdNR1A4Y3R1QVphbzBLTENTTW8weUs0VHJQVmR5SGZfMA?oc=5",
+      "title": "미래에셋생명 사내 '마음충전소' 운영, 뇌파 측정부터 1:1 맞춤 상담까지",
+      "desc": "미래에셋생명 사내 '마음충전소' 운영, 뇌파 측정부터 1:1 맞춤 상담까지 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81V1RTTWxFQ01HR2dzeU9VTmE3NW1DMEdKTTJaY3Z6XzdJQTE4Z0RGVWQwNmttSXZCYXgzTmRyT1VfZTlDeGk5bGJ6elpZZWkzbkgyNm1sZE9sa1lLSTJNdGtkSUVDNWhTUkNrUV9ORWVhRVE?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -411,9 +408,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보호",
-      "desc": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보호 이코노미사이언스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFWXAxVFZwTXNYd21EbnhDMjFJdDBCRkt1T0NNMDFmY01SQ3JaTk9YR2V0c3I5NnFQcmN0NlRZNTNYRkZfWDViVk9USTFrTld5Z2xVNmpHWG1FQ3BkQ2txYjN3czZHcHRMRXVPSnJQMA?oc=5",
+      "title": "조선대 원스톱학생상담센터, 전국 우수상담기관 선정",
+      "desc": "조선대 원스톱학생상담센터, 전국 우수상담기관 선정 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jOVlmVVQ0OHJnc1NTSGJWRmoyc0FZd2Y5SXRxd3p2NDJTQkZRczVLZVpveU8tajdWUWpYRHdRWTBUd1EtTElURkdYYmk1SjRWbGtGeHJWdlYtTkhCYnZMS2NRMXI2VFhiSXNMWVIyQQ?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -427,9 +424,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "조선대 원스톱학생상담센터, 전국 우수상담기관 선정",
-      "desc": "조선대 원스톱학생상담센터, 전국 우수상담기관 선정 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jOVlmVVQ0OHJnc1NTSGJWRmoyc0FZd2Y5SXRxd3p2NDJTQkZRczVLZVpveU8tajdWUWpYRHdRWTBUd1EtTElURkdYYmk1SjRWbGtGeHJWdlYtTkhCYnZMS2NRMXI2VFhiSXNMWVIyQQ?oc=5",
+      "title": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보호",
+      "desc": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보호 이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFWXAxVFZwTXNYd21EbnhDMjFJdDBCRkt1T0NNMDFmY01SQ3JaTk9YR2V0c3I5NnFQcmN0NlRZNTNYRkZfWDViVk9USTFrTld5Z2xVNmpHWG1FQ3BkQ2txYjN3czZHcHRMRXVPSnJQMA?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -494,6 +491,14 @@
       "title": "[학과탐방] 3년간 논문 71편 게재 ‘심리전문가 산실’...한양사이버대 일반대학원 상담·임상심리학과",
       "desc": "[학과탐방] 3년간 논문 71편 게재 ‘심리전문가 산실’...한양사이버대 일반대학원 상담·임상심리학과 Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWwxRVFJYzFZS3JINElYRDR1X0VYZklRWWMxTkFha29UUUhqMG9KSXdyY09PQnRhVEI4eWI4R2J4SDJNUU1lMmJNTDhfZGM3Tkp4RkJwMU5sSFdtb0ljWEdUUGg3R3NYZlFidloxVkdJR0xPYzVmUmZMY0VzcW0xc3NuTFFPTzZSdFHSAZ4BQVVfeXFMTzZEdzhOUE94UmE2RmNsbEFLbmtpRUN2aGlMVnozSDRMM3FScE1FUXRjRGt3YTJkN2NZVm9obUM2VUhOQjhJQ1ExVmxZaFVkLUdVcl9rSGVXNWZ0TE96SXJpb0lpeFU4VW9CN0FrWGRzbE9PbVFfMjBTWFQyeWU5NzZZMWFCcDRSTXNSRFpLVmdCOS0wNzhEbGhXLUFjTGc?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[ESG] ﻿미래에셋생명, 임직원 스트레스 관리 나선다… 사내 ‘마음충전소’ 운영",
+      "desc": "[ESG] ﻿미래에셋생명, 임직원 스트레스 관리 나선다… 사내 ‘마음충전소’ 운영 비즈니스리포트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZkp6b2toOGtmWkJ5eHhCSk5aU2xSYjRKS1JQOFp4NWthNXFvMVdRQUUwaF9sZmU3M0lwWmQydjhEWURPN1BQY29oYnQyaEdQeWNIZVc0RHp0LTNBUjBTSWhLeXYxbU1PNFlreUFoMA?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -611,14 +616,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "[인천광역시] 《심층분석》 '외로움 대응' 첫해 성과, 상담 · 공간 · 회복 잇다...내년 과제 '조기발굴 · 대면 안부 지원' 확대",
-      "desc": "[인천광역시] 《심층분석》 '외로움 대응' 첫해 성과, 상담 · 공간 · 회복 잇다...내년 과제 '조기발굴 · 대면 안부 지원' 확대 한국지방정부신문",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02aXpLal9ZNHJwZHlDdVp6REhxUDVfS1lCcXUwWG1QSUR5VWdjZy12NTZpVnktckhYYnE5WjI1emlPRlQ3NTJmZEN2N1E1MWc5T2lmNHFuRGI3eEk3UnkxYUhVS3NtX2lKNVoyaWxUY2RiQQ?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "설계사에 폭언·성희롱하면 상담 중단…토스인슈, 블랙컨슈머 대응 제도 운영",
       "desc": "설계사에 폭언·성희롱하면 상담 중단…토스인슈, 블랙컨슈머 대응 제도 운영 뉴스1",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53b2VONURWRGh4X1MxcnlwX1liU2wxeG9lTmNMMXNfWTk4dDFYYVlvY3RwTnc0S0JNSkNuaUlHSXVnbHpwZW1HVHIwY0x6cHgydE5qOWxJckppaGEzUXhnRg?oc=5",
@@ -636,8 +633,8 @@
     },
     {
       "title": "완주군, 전문가 자문으로 아동 맞춤 복지 강화",
-      "desc": "완주군, 전문가 자문으로 아동 맞춤 복지 강화 한국미디어뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXQWFhVEc0RlZyQjBzM2N5TElrUUtxelRNaXlwSDBsR2dLM3A2ajlvcXJ4Zzh6ZUxCcVJXdzM2eVpmSFNNMFBPeEpzVldEdW8yTDBsOFdCZFNXeEMzbzNzVThXWllSQQ?oc=5",
+      "desc": "완주군, 전문가 자문으로 아동 맞춤 복지 강화 뉴스파이어",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42S2VIbU05Z2xNcFZ0b1hFMnEyUV9fVXM2cllWcm5LYWFXSEx5Z2lyN056d2pISVlEdFNSNFEwUTdadmtVOTJnenFJMDBkcFVQakREZ1lrbFFLUE1rRV9HckxXRmRGUUdhQVcwS2ItZw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -662,6 +659,14 @@
       "title": "[미래 직업 칼럼] 옥상동물위로상담사",
       "desc": "[미래 직업 칼럼] 옥상동물위로상담사 강건문화뉴스",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9VbFpTdTBZbnphWmdxazZveU1rSkd0VUEwWTJOZExRZlVsSFhLbHdKcDFNSXVidWFCQWZRSTBn?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "MMA UFC 더스틴 포이리에 충격 고백 \"회복 불가능한 뇌 손상… 건강 문제...",
+      "desc": "현역 시절 10차례나 '파이트 오브 더 나이트' 보너스를 받을 만큼 치열한 명경기를 거듭했던 더스틴 포이리에는 MMA 무대에서 겪은 충격의 여파로 상담과 심리치료를 받았고, 선택적 세로토닌 재흡수 억제제(SSRI)까지...",
+      "url": "https://www.ftimes.kr/news/articleView.html?idxno=41882",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1075,17 +1080,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "경성대, 장애인 무용단 ‘품’ 정기공연…학생 주도형 진로 프로젝트 성...",
-      "desc": "◆ 학생 주도형 진로 탐색 프로젝트 10개 성과 공유 경성대 진로·심리상담센터는 지난 22일 교내 계단강의실에서 ‘2026학년도 2학기 I-Brand 열정+학기제 결과공유회 및 성과전시회’를 개최했다. I-Brand 열정+학기제는...",
-      "url": "https://www.viva100.com/article/20261224500573",
+      "title": "화성특례시, '그냥드림' 연계해 폐업 소상공인 지원체계 구축 추진",
+      "desc": "소상공인의 심리적 거부감과 낙인감을 줄이기 위해 접근 단계의 표현은 '먹거리 지원'에서 '재도전 안내'로 바꾼다. 그냥드림 먹거리는 생활을 지원하고 상담의 계기를 마련하는 데 활용할 계획이다. ◇ 발굴 건수보다...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035229",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "화성특례시, '그냥드림' 연계해 폐업 소상공인 지원체계 구축 추진",
-      "desc": "소상공인의 심리적 거부감과 낙인감을 줄이기 위해 접근 단계의 표현은 '먹거리 지원'에서 '재도전 안내'로 바꾼다. 그냥드림 먹거리는 생활을 지원하고 상담의 계기를 마련하는 데 활용할 계획이다. ◇ 발굴 건수보다...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035229",
+      "title": "경성대, 장애인 무용단 ‘품’ 정기공연…학생 주도형 진로 프로젝트 성...",
+      "desc": "◆ 학생 주도형 진로 탐색 프로젝트 10개 성과 공유 경성대 진로·심리상담센터는 지난 22일 교내 계단강의실에서 ‘2026학년도 2학기 I-Brand 열정+학기제 결과공유회 및 성과전시회’를 개최했다. I-Brand 열정+학기제는...",
+      "url": "https://www.viva100.com/article/20261224500573",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1227,17 +1232,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "교보생명, 금융소비자 보호부터 취약계층 자립까지…포용금융 실천 앞장",
-      "desc": "외국어 상담 서비스 등도 마련해 금융서비스 이용 과정에서 겪는 불편을 줄이고 있다. 미래세대의 성장과... 보호대상아동의 성장 단계에 맞춰 기초 언어교육과 심리·정서 지원, 금융교육 등을 제공하며 진학과 취업...",
-      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217322",
+      "title": "72시간공부캠프, 2027년 윈터스쿨 신입생 모집",
+      "desc": "72시간공부캠프는 입소 후 대학생 멘토와의 개별 상담을 통해 학생의 학습 수준과 공부 습관, 과목별... 박 대표는 학생 한 명을 하나의 세상으로 바라보는 교육관을 바탕으로 학습 진도뿐 아니라 생활 습관과 심리 상태...",
+      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93425",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "72시간공부캠프, 2027년 윈터스쿨 신입생 모집",
-      "desc": "72시간공부캠프는 입소 후 대학생 멘토와의 개별 상담을 통해 학생의 학습 수준과 공부 습관, 과목별... 박 대표는 학생 한 명을 하나의 세상으로 바라보는 교육관을 바탕으로 학습 진도뿐 아니라 생활 습관과 심리 상태...",
-      "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93425",
+      "title": "교보생명, 금융소비자 보호부터 취약계층 자립까지…포용금융 실천 앞장",
+      "desc": "외국어 상담 서비스 등도 마련해 금융서비스 이용 과정에서 겪는 불편을 줄이고 있다. 미래세대의 성장과... 보호대상아동의 성장 단계에 맞춰 기초 언어교육과 심리·정서 지원, 금융교육 등을 제공하며 진학과 취업...",
+      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217322",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1531,17 +1536,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "토스인슈어런스, 설계사 보호 '블랙컨슈머 대응 제도' 안착",
-      "desc": "토스인슈어런스는 피해 설계사를 대상으로 심리상담을 지원하는 한편 제도 오남용을 방지하기 위한 내부 기준도 지속 정비하고 있다. 조병익 토스인슈어런스 대표는 “설계사가 심리적 부담 없이 온전히 상담에 임할 때...",
-      "url": "https://www.etnews.com/20261224000085",
+      "title": "중구, '2026년 한국지방자치경쟁력지수(KLCI)' 분석 결과, '건강문화' 경...",
+      "desc": "등 심리지원 등 주민들의 마음건강을 챙기고 있다. 생명존중안심마을은 보건의료, 교육, 복지, 지역사회... 올해는 체력 측정과 맞춤형 영양·운동 상담을 한곳에서 제공하는 '언제나 튼튼센터'도 문을 열었다. 아이...",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=326020",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "중구, '2026년 한국지방자치경쟁력지수(KLCI)' 분석 결과, '건강문화' 경...",
-      "desc": "등 심리지원 등 주민들의 마음건강을 챙기고 있다. 생명존중안심마을은 보건의료, 교육, 복지, 지역사회... 올해는 체력 측정과 맞춤형 영양·운동 상담을 한곳에서 제공하는 '언제나 튼튼센터'도 문을 열었다. 아이...",
-      "url": "https://www.cnbizm.com/news/articleView.html?idxno=326020",
+      "title": "토스인슈어런스, 설계사 보호 '블랙컨슈머 대응 제도' 안착",
+      "desc": "토스인슈어런스는 피해 설계사를 대상으로 심리상담을 지원하는 한편 제도 오남용을 방지하기 위한 내부 기준도 지속 정비하고 있다. 조병익 토스인슈어런스 대표는 “설계사가 심리적 부담 없이 온전히 상담에 임할 때...",
+      "url": "https://www.etnews.com/20261224000085",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1779,17 +1784,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보...",
-      "desc": "피해 설계사의 정서적 회복을 위한 심리 상담과 후속 관리도 병행한다. 조병익 토스인슈어런스 대표는 설계사가 심리적 부담 없이 업무에 집중할 수 있는 환경이 고객에게 제공하는 보험 상담의 질을 높이는 기반이라며...",
-      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143061",
+      "title": "대전소방본부, 내년 소방 예산 2330억 원 확정…올해보다 5.1%↑",
+      "desc": "재난 현장에 출동한 대원들의 심리 회복을 돕는 '찾아가는 심리상담실' 운영 예산은 올해 1억 6707만 원에서 내년 3억 2053만 원으로 약 1.9배 늘렸다. 소방공무원 특수건강진단에는 6억 5840만 원을 편성했다....",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=818936",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "대전소방본부, 내년 소방 예산 2330억 원 확정…올해보다 5.1%↑",
-      "desc": "재난 현장에 출동한 대원들의 심리 회복을 돕는 '찾아가는 심리상담실' 운영 예산은 올해 1억 6707만 원에서 내년 3억 2053만 원으로 약 1.9배 늘렸다. 소방공무원 특수건강진단에는 6억 5840만 원을 편성했다....",
-      "url": "http://www.dtnews24.com/news/articleView.html?idxno=818936",
+      "title": "토스인슈어런스, 폭언·성희롱에 본사가 직접 대응…설계사 감정노동 보...",
+      "desc": "피해 설계사의 정서적 회복을 위한 심리 상담과 후속 관리도 병행한다. 조병익 토스인슈어런스 대표는 설계사가 심리적 부담 없이 업무에 집중할 수 있는 환경이 고객에게 제공하는 보험 상담의 질을 높이는 기반이라며...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143061",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1819,17 +1824,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "크리스마스에 우울한 이유 있네… ‘남들은 다 즐겁다’는 착각",
-      "desc": "미국 케네디킹칼리지 심리학자 피터 페레티 박사가 대학생 420명을 조사한 결과, 크리스마스에 우울감을... 다만 우울감이 크리스마스가 지난 뒤에도 이어지거나 일상생활에 지장을 줄 정도라면 전문의 상담을...",
-      "url": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401085.html",
+      "title": "대전소방 내년 살림 2331억원…재난 대응에 힘 싣는다",
+      "desc": "찾아가는 심리상담실 운영 예산은 올해 1억6707만원에서 내년 3억2053만원으로 약 1.9배 늘렸으며 소방공무원 특수건강진단에는 6억5840만원을 편성했다. 현장 활동 대원의 급식비 산정 기준도 기존 출동차량...",
+      "url": "https://www.newspim.com/news/view/20261224000333",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "대전소방 내년 살림 2331억원…재난 대응에 힘 싣는다",
-      "desc": "찾아가는 심리상담실 운영 예산은 올해 1억6707만원에서 내년 3억2053만원으로 약 1.9배 늘렸으며 소방공무원 특수건강진단에는 6억5840만원을 편성했다. 현장 활동 대원의 급식비 산정 기준도 기존 출동차량...",
-      "url": "https://www.newspim.com/news/view/20261224000333",
+      "title": "크리스마스에 우울한 이유 있네… ‘남들은 다 즐겁다’는 착각",
+      "desc": "미국 케네디킹칼리지 심리학자 피터 페레티 박사가 대학생 420명을 조사한 결과, 크리스마스에 우울감을... 다만 우울감이 크리스마스가 지난 뒤에도 이어지거나 일상생활에 지장을 줄 정도라면 전문의 상담을...",
+      "url": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401085.html",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -1891,17 +1896,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "성희롱·폭언 직접 대응…토스인슈어런스 “‘블랙컨슈머 대응 제도’ ...",
-      "desc": "이후에는 피해 설계사를 대상으로 심리 상담을 지원하고, 관리자를 통한 멘탈 케어와 후속 커뮤니케이션을 병행하고 있다. 또 유사 사례 재발을 막기 위한 사후 관리와 함께 제도 오남용 방지를 위해 관련 기준도...",
-      "url": "https://biz.heraldcorp.com/article/10979390?ref=naver",
+      "title": "조대규 교보생명 사장, 취약계층 보호·포용금융 가치 확산에 '한뜻'",
+      "desc": "어르신·장애인 우선배려창구와 외국어 상담 서비스 등을 마련해 금융서비스 접근성을 높이고 있다.... 해당 사업을 통해 기초 언어교육과 심리·정서 지원, 금융교육, 디지털 창의교육 등 성장 단계에 맞춘 프로그램을...",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94640",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "조대규 교보생명 사장, 취약계층 보호·포용금융 가치 확산에 '한뜻'",
-      "desc": "어르신·장애인 우선배려창구와 외국어 상담 서비스 등을 마련해 금융서비스 접근성을 높이고 있다.... 해당 사업을 통해 기초 언어교육과 심리·정서 지원, 금융교육, 디지털 창의교육 등 성장 단계에 맞춘 프로그램을...",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94640",
+      "title": "성희롱·폭언 직접 대응…토스인슈어런스 “‘블랙컨슈머 대응 제도’ ...",
+      "desc": "이후에는 피해 설계사를 대상으로 심리 상담을 지원하고, 관리자를 통한 멘탈 케어와 후속 커뮤니케이션을 병행하고 있다. 또 유사 사례 재발을 막기 위한 사후 관리와 함께 제도 오남용 방지를 위해 관련 기준도...",
+      "url": "https://biz.heraldcorp.com/article/10979390?ref=naver",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2251,17 +2256,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "학생 마음건강, 스마트폰으로 살핀다…성북강북교육지원청 플랫폼 보급",
-      "desc": "학생들이 스마트폰으로 자신의 마음 상태를 살피고, 심리·정서적 어려움을 겪을 때 도움받을 곳을 찾을 수... 상담이나 치료 등 전문적인 도움이 필요할 때 이용할 수 있는 지원기관도 안내한다. 모든 화면에 도움 요청...",
-      "url": "https://www.news1.kr/society/education/6396775",
+      "title": "'실패한 시즌' 딛고 재도약 도전…KIA 홍창기 \"얻은 것도 배운 것도 많았...",
+      "desc": "지난 7월부터 시즌을 마칠 때까지는 2~3주에 한 번씩 심리상담도 받았다. 홍창기는 \"교수님께서 결과를 너무 많이 생각한다고 하시더라. 결과를 조금 내려놓고 과정에만 집중하자는 생각이 머리에 박히도록 말씀해...",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921632",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "'실패한 시즌' 딛고 재도약 도전…KIA 홍창기 \"얻은 것도 배운 것도 많았...",
-      "desc": "지난 7월부터 시즌을 마칠 때까지는 2~3주에 한 번씩 심리상담도 받았다. 홍창기는 \"교수님께서 결과를 너무 많이 생각한다고 하시더라. 결과를 조금 내려놓고 과정에만 집중하자는 생각이 머리에 박히도록 말씀해...",
-      "url": "https://www.newsis.com/view/NISX20261223_0003921632",
+      "title": "'교차고용 금지법', 약사사회는 무엇을 얻었는가?",
+      "desc": "'교차고용 금지법', 약사사회는 무엇을 얻었는가? 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yaGhndW1tNDMxTzJfQWsxVWQ4Umk0WkJIN1NIbDhheWpkSXVIbHFWMEp2OS1wOE4tS2Y2N2dUVWNXNkw5LWMyZ2tHTHk2Z2JOaGpQOTZ3?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2275,9 +2280,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "[특별기고] '교차고용 금지법', 약사사회는 무엇을 얻었는가?",
-      "desc": "[특별기고] '교차고용 금지법', 약사사회는 무엇을 얻었는가? 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yaGhndW1tNDMxTzJfQWsxVWQ4Umk0WkJIN1NIbDhheWpkSXVIbHFWMEp2OS1wOE4tS2Y2N2dUVWNXNkw5LWMyZ2tHTHk2Z2JOaGpQOTZ3?oc=5",
+      "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
+      "desc": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’ 헬스조선",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hNjJJNldhOVpIa21hWG9mUEVoem1ubkdvZjRvai1vWFFPanljX3JISEs0Q3NqbHlHMzh2MVZFcnJGRGh2Um9BN0ZyTEZEZWNhd0d6ZjlpUWEwMXpzSnB6bW9jZEJoM091RG16VEtMc0JXMExWNjRqT1p4RE5Wc1E?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "약사사회, 안전상비의약품 품목ㆍ판매처 확대 방침 규탄 릴레이 外",
+      "desc": "약사사회, 안전상비의약품 품목ㆍ판매처 확대 방침 규탄 릴레이 外 의약뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2LVdfTFJWTlc4Q1pDS0VqN3pNWTRKdFo2djVwdWw1d1VFSUUxVnJzMGUyTVE4MVlRYjBCeWszazB1cmprSm5nWGs5YV9WbGd6VFEzaWphSzU4UTg4bUxCV2ZCcEFndzNt?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2299,6 +2312,14 @@
       "reason": "title_rules"
     },
     {
+      "title": "광진구약, 하반기 감사 열고 회무·회계 결산",
+      "desc": "광진구약, 하반기 감사 열고 회무·회계 결산 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwT2szSk95XzFhS29EUE1WZU1rQTQ0VTBabUdLaVZmU1FPYkdXSlR4WlJsZWpnU1Q2eEJ3MGpITHhiTlNkVmV3MG90emF2dFpjaV9CQzlB?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
       "title": "AI가 답할 때, 약사는 묻는다",
       "desc": "AI가 답할 때, 약사는 묻는다 약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlUmRZcGpMVENMOEc3WC1WTllJOU1ramJzMnBvYjU4UFpHWWFaRnhNdEZWNW95RlVGeTRQdDd5a3FBUk9zTkMzTjJjUXhBdEhiTEZzWDhfVy1hT3hDSDVWRDdzY1otekxYaWNfWA?oc=5",
@@ -2315,14 +2336,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "광진구약, 하반기 감사 열고 회무·회계 결산",
-      "desc": "광진구약, 하반기 감사 열고 회무·회계 결산 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwT2szSk95XzFhS29EUE1WZU1rQTQ0VTBabUdLaVZmU1FPYkdXSlR4WlJsZWpnU1Q2eEJ3MGpITHhiTlNkVmV3MG90emF2dFpjaV9CQzlB?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "분당차병원 등 5곳 상급종병 지정…문전약국 약값 달라진다",
       "desc": "분당차병원 등 5곳 상급종병 지정…문전약국 약값 달라진다 데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RYWVWRUxuMlVLSUM5NWpvWDNTbVV0N2Jhb3VMdzZWakRKX2UxR2pzWDhQMFRvazlsamtSTlNBNGljREtYRnRuTXM2U1huaEZCSlVySExB?oc=5",
@@ -2331,17 +2344,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "내일부터 마약류 처방·조제 전 DUR 확인 '의무화'",
-      "desc": "내일부터 마약류 처방·조제 전 DUR 확인 '의무화' 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56amRJeUI2S2cwVDFRaE5uM1g4eC15LUhmcEx4Z0dOV1pEOVhRS2VENGZxMTFCZkhFRVB0YXJiaHFKNDhuaGRVLUs3MzNUX1RLOUREdVJ3?oc=5",
+      "title": "보령, 30년 넘은 원남동 사옥 떠나나…'이전설' 솔솔",
+      "desc": "보령, 30년 넘은 원남동 사옥 떠나나…'이전설' 솔솔 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBra0hUMVhwaXNwQjVYQ2wwcmUxeWl5LUpwdHZFS3pROUpoenVPZnM2UDF5dDJ4VnQ1OHpkN0pPeE1aQXdXMm5CaHZYZkRzWE5qZzRJc3JR?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "보령, 30년 넘은 원남동 사옥 떠나나…'이전설' 솔솔",
-      "desc": "보령, 30년 넘은 원남동 사옥 떠나나…'이전설' 솔솔 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBra0hUMVhwaXNwQjVYQ2wwcmUxeWl5LUpwdHZFS3pROUpoenVPZnM2UDF5dDJ4VnQ1OHpkN0pPeE1aQXdXMm5CaHZYZkRzWE5qZzRJc3JR?oc=5",
+      "title": "내일부터 마약류 처방·조제 전 DUR 확인 '의무화'",
+      "desc": "내일부터 마약류 처방·조제 전 DUR 확인 '의무화' 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56amRJeUI2S2cwVDFRaE5uM1g4eC15LUhmcEx4Z0dOV1pEOVhRS2VENGZxMTFCZkhFRVB0YXJiaHFKNDhuaGRVLUs3MzNUX1RLOUREdVJ3?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2371,14 +2384,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "\"약사도 환자 투약이력 응급조회\"…병원급 이상으로 권한 확대",
-      "desc": "\"약사도 환자 투약이력 응급조회\"…병원급 이상으로 권한 확대 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44eDcwVW90aEFsSTVNVFBoRy1aZDdKQTltTEk5ZkpnRFhQaS1naU5lUnM5TFIxb1kyTGkxbnlJVk9OV1FhSjBCVmJnV3BmLXB6?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "강원도약 \"약물 운전 규제 강화, 편의점 약 확대는 모순\"",
       "desc": "강원도약 \"약물 운전 규제 강화, 편의점 약 확대는 모순\" 데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QSUVwNXVQaGVWdlNqTlNmdjh6TVlUQ1h2ZWNjWEk5YjBueUtDN3ZJNUFpRFNYdkE5WGRjUlBHWkViSGJJTFpLOGxNZzJDamIwQVBnWU1B?oc=5",
@@ -2390,6 +2395,14 @@
       "title": "약사회, 안전상비의약품 품목 확대 반대…공공심야약국 확충 요구",
       "desc": "약사회, 안전상비의약품 품목 확대 반대…공공심야약국 확충 요구 메디포뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNnhTcnR1aVVjM1Z4bnl0cFpCT1NuTTNIMnBOWVRPcDNPaTBwRkpSTlk2TzlOVVlTOGZCQXVrWHluYWFZRDktMV85aUxBblZpQk9tRmtrb0tIaURfR1RiMl9QTWw?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "\"약사도 환자 투약이력 응급조회\"…병원급 이상으로 권한 확대",
+      "desc": "\"약사도 환자 투약이력 응급조회\"…병원급 이상으로 권한 확대 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44eDcwVW90aEFsSTVNVFBoRy1aZDdKQTltTEk5ZkpnRFhQaS1naU5lUnM5TFIxb1kyTGkxbnlJVk9OV1FhSjBCVmJnV3BmLXB6?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2411,17 +2424,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "성북구약, 연말 '사랑나눔 사랑실천 이웃돕기' 일환 성금 전달",
-      "desc": "성북구약, 연말 '사랑나눔 사랑실천 이웃돕기' 일환 성금 전달 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtVmpSeXpGdVoyRWV4TnNFNXVpWXFsUGtnR19pSHlSVU1uQ21KcS1XSEVpc3pwOTh2V1oxYWxTQThQeWpUX2I1QTNRcmdQQnJtd2lsc3Fn?oc=5",
+      "title": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\"",
+      "desc": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Gdk0ydEhCV3hBTDZpWFN4TXd4Q2ZMZERoMi1hVnhTMFRNc1p2QXdINUJEMHJvMk9jTllhWE5UQ2dIWmFvTS1NMGRwY3djTmVrMFRnZDFB?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\"",
-      "desc": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Gdk0ydEhCV3hBTDZpWFN4TXd4Q2ZMZERoMi1hVnhTMFRNc1p2QXdINUJEMHJvMk9jTllhWE5UQ2dIWmFvTS1NMGRwY3djTmVrMFRnZDFB?oc=5",
+      "title": "성북구약, 연말 '사랑나눔 사랑실천 이웃돕기' 일환 성금 전달",
+      "desc": "성북구약, 연말 '사랑나눔 사랑실천 이웃돕기' 일환 성금 전달 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtVmpSeXpGdVoyRWV4TnNFNXVpWXFsUGtnR19pSHlSVU1uQ21KcS1XSEVpc3pwOTh2V1oxYWxTQThQeWpUX2I1QTNRcmdQQnJtd2lsc3Fn?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2459,9 +2472,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "\"약사·한약사 협의체 연내 출범…약국 명칭 규제 내년으로\"",
-      "desc": "\"약사·한약사 협의체 연내 출범…약국 명칭 규제 내년으로\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hYTBHT1dETHNRS2ktdEVIdHg1R29tV1pTazY2dlFyYUZVY3pKN1dNb0xkMVZIaWhGX0lROHNneHBsNzNPa1NuNV9GdUppZHVjWkFHa01B?oc=5",
+      "title": "광주시약 \"항히스타민·제산제 상비약으로? 큰일날 일\"",
+      "desc": "광주시약 \"항히스타민·제산제 상비약으로? 큰일날 일\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDeW9mOTlXMEhUZmxOSWR1VDdVMHhqeXFSMXZzM2FYelBpbmowRVVVWDVPZ2Y5OE5YUVNjdTNUMmtoZVpSc3BTMk91bVZscnRmbUtzdF9B?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2483,25 +2496,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "광주시약 \"항히스타민·제산제 상비약으로? 큰일날 일\"",
-      "desc": "광주시약 \"항히스타민·제산제 상비약으로? 큰일날 일\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDeW9mOTlXMEhUZmxOSWR1VDdVMHhqeXFSMXZzM2FYelBpbmowRVVVWDVPZ2Y5OE5YUVNjdTNUMmtoZVpSc3BTMk91bVZscnRmbUtzdF9B?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "교차고용 금지·무약촌 안전상비약법, 29일 본회의 통과 주목",
-      "desc": "교차고용 금지·무약촌 안전상비약법, 29일 본회의 통과 주목 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53ZGxLWkdTVWMtSXBEa0dUNXo0ZXB4UEtkRXA4RFRQQXZQYVFLSTRQVF9FejRELUZCYzltbFh6MmJVSTdNeng2YkRRdkdMMW1lcnBqdk5n?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "연내 처리 탄력…약사·한약사 교차고용 제한법 법사위 상정",
-      "desc": "연내 처리 탄력…약사·한약사 교차고용 제한법 법사위 상정 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lZGx6MlZwT2gwczdJWEVCUXJPaFRkZUJ1ZzFId09XWS1tTXlBN0Z0R2VRVVVyQVl4SnNSQm05aEUyU0VoNEpPQk1mOWZXYlRySWFOM1JB?oc=5",
+      "title": "약준모, 처방오류 약사중재 사례 3500건 축적",
+      "desc": "약준모, 처방오류 약사중재 사례 3500건 축적 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tbjBGR05MZTl4RjRkRzg0M1JlRTVqS1hLSUZ6Q0FBOTU0dWZzV2FiekNUNmRuMWpMUjd2Y1E0NG1sY2FadWNYRXBScnU2LTFRZzNSLV9Mdjl0OUhQYmFDSnY4LTlRcUpGM005aw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2515,49 +2512,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "대웅제약, 혁신형 제약기업 인증…매출 15.8% R&D 투자",
-      "desc": "대웅제약, 혁신형 제약기업 인증…매출 15.8% R&D 투자 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nczM4bEFzZWdlLVVDNEFQek9aQ25XQ3NlbFhlcTZCR1pVZXRDMzdJTDRNdHNyWnd1aEdielE3ZzU1X1ZHRVpMVWU4TnM4OVQ3U3lsVmJB?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "약준모, 처방오류 약사중재 사례 3500건 축적",
-      "desc": "약준모, 처방오류 약사중재 사례 3500건 축적 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tbjBGR05MZTl4RjRkRzg0M1JlRTVqS1hLSUZ6Q0FBOTU0dWZzV2FiekNUNmRuMWpMUjd2Y1E0NG1sY2FadWNYRXBScnU2LTFRZzNSLV9Mdjl0OUhQYmFDSnY4LTlRcUpGM005aw?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "[팜리쿠르트] 알보젠·부광약품·셀트리온제약 등 다직종 채용",
-      "desc": "[팜리쿠르트] 알보젠·부광약품·셀트리온제약 등 다직종 채용 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQjB3amtBY05qUlpFbmF2S2RfczBuTHdPYVZ4MnNVVnVyRXQ0R0FadmhLMVJhSHZkSnlSLU5NYlp6TEdrOGhYYWJscWhhdW5Gby12VDhR?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "임상 전 기술수출 노린다…샤페론, 日 물질특허 등록 결정",
-      "desc": "임상 전 기술수출 노린다…샤페론, 日 물질특허 등록 결정 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1N3hNUVJJYnBmT0s0SHFuUDh0YXdwV0tfWGtaaEw1a0RKMHJhMXB0Y2o3Y2JTNXB6UUtCX19paWNpQ3RYX1dCUzNhYm9DMnNsS3FrdVhR?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "2027년 돈값 하는 영양제는?",
       "desc": "2027년 돈값 하는 영양제는? 약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5RlY4VTRLY2xiRHNtTkdhYzhUN0RnMlFNaFAybVlMQ0J3dUl6blhNUFdsTXdrMHE0NnZrNDhKWmc5eVhlWVFUNk1hMEUzOTZVMk1mVWkxa0kwalBvN3JIb0lkdEt1clQzNE4zeg?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동'",
-      "desc": "강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동' 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EcDkxQUhRZXczMHVCeFlmaS1EZ253MFR1UnJRbEdwa256SjhVM2JqSGhhSU5BVF9PclFtU1JHSnVPOUlYNnQ0S1I1bE5aUXB1N2xqcnp3?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2571,17 +2528,33 @@
       "reason": "title_rules"
     },
     {
-      "title": "보령, 3제 복합제 '카나브젯정' 일부 제조번호 영업자 회수",
-      "desc": "보령, 3제 복합제 '카나브젯정' 일부 제조번호 영업자 회수 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00YlNVSEN5RzNhVlhaSW9GUjNxc1pkejllcUNnLWNqV1RxY3IzTHh6OHZ3TWt6VkJwMWdZeGJJbGx0a004RUZlcWNxN1ZzcnBjenJVQkF3?oc=5",
+      "title": "대웅제약, 혁신형 제약기업 인증…매출 15.8% R&D 투자",
+      "desc": "대웅제약, 혁신형 제약기업 인증…매출 15.8% R&D 투자 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nczM4bEFzZWdlLVVDNEFQek9aQ25XQ3NlbFhlcTZCR1pVZXRDMzdJTDRNdHNyWnd1aEdielE3ZzU1X1ZHRVpMVWU4TnM4OVQ3U3lsVmJB?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "휴메딕스·휴온스바이오파마, 제천시 여성친화기업 선정",
-      "desc": "휴메딕스·휴온스바이오파마, 제천시 여성친화기업 선정 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JUTlZRG85ZXhkLS10Y1piZWNtaHZ4dEt3SG9XMVltWGJDdEpVUjR2V3diSkJ3Z1pWSGxlaVBMczlLN3R5eVNJaE93d2p1VHVxeDA0LUp3?oc=5",
+      "title": "[팜리쿠르트] 알보젠·부광약품·셀트리온제약 등 다직종 채용",
+      "desc": "[팜리쿠르트] 알보젠·부광약품·셀트리온제약 등 다직종 채용 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XQjB3amtBY05qUlpFbmF2S2RfczBuTHdPYVZ4MnNVVnVyRXQ0R0FadmhLMVJhSHZkSnlSLU5NYlp6TEdrOGhYYWJscWhhdW5Gby12VDhR?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동'",
+      "desc": "강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동' 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EcDkxQUhRZXczMHVCeFlmaS1EZ253MFR1UnJRbEdwa256SjhVM2JqSGhhSU5BVF9PclFtU1JHSnVPOUlYNnQ0S1I1bE5aUXB1N2xqcnp3?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "임상 전 기술수출 노린다…샤페론, 日 물질특허 등록 결정",
+      "desc": "임상 전 기술수출 노린다…샤페론, 日 물질특허 등록 결정 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1N3hNUVJJYnBmT0s0SHFuUDh0YXdwV0tfWGtaaEw1a0RKMHJhMXB0Y2o3Y2JTNXB6UUtCX19paWNpQ3RYX1dCUzNhYm9DMnNsS3FrdVhR?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2603,17 +2576,25 @@
       "reason": "title_rules"
     },
     {
-      "title": "아진약품, 영업 인력 2배로 충원…\"비뇨의학 학술역량 극대화\"",
-      "desc": "아진약품, 영업 인력 2배로 충원…\"비뇨의학 학술역량 극대화\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZR185bml1Z1BTYk1Kbk5WaVlxaVllVVJvblRzVGp6aE1Tbzc0SjM3QVlIdXJTTmRucGJpMHJxaTFlTnU4SUJTWVB6akVWTkgxUHdBaU9n?oc=5",
+      "title": "대전시약 \"국민 안전 위협 의약품 규제 완화 즉각 중단하라\"",
+      "desc": "대전시약 \"국민 안전 위협 의약품 규제 완화 즉각 중단하라\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42Y194THpINmh3LW9LRWg1dFNwWkZrQnNnSTNwSUl6YjM1WlBGX3JHYmxzbzMxNEs0NjFuaDJSUWNkcWpUN2xOTktHTHFqWXBMcXFZMHhn?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "체인약국 두 자릿수 늘었지만…약국당 매출 12.5% 뒷걸음질",
-      "desc": "체인약국 두 자릿수 늘었지만…약국당 매출 12.5% 뒷걸음질 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eHhjZzVLbnc0NWJKcmVIUm0yZFIzWUNQVkNlazlxbXVrYnFVekprRlZPSFU1RFpOcElGVXpZM1FKdWtoQUNaRjhLdDg5QWZMYmwxc2tn?oc=5",
+      "title": "휴메딕스·휴온스바이오파마, 제천시 여성친화기업 선정",
+      "desc": "휴메딕스·휴온스바이오파마, 제천시 여성친화기업 선정 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JUTlZRG85ZXhkLS10Y1piZWNtaHZ4dEt3SG9XMVltWGJDdEpVUjR2V3diSkJ3Z1pWSGxlaVBMczlLN3R5eVNJaE93d2p1VHVxeDA0LUp3?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "보령, 3제 복합제 '카나브젯정' 일부 제조번호 영업자 회수",
+      "desc": "보령, 3제 복합제 '카나브젯정' 일부 제조번호 영업자 회수 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00YlNVSEN5RzNhVlhaSW9GUjNxc1pkejllcUNnLWNqV1RxY3IzTHh6OHZ3TWt6VkJwMWdZeGJJbGx0a004RUZlcWNxN1ZzcnBjenJVQkF3?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2627,9 +2608,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울시약 \"상비약 품목 확대·24시간 영업 요건 완화 철회를\"",
-      "desc": "서울시약 \"상비약 품목 확대·24시간 영업 요건 완화 철회를\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kV3cwZDBMMXNEVWpHa2dLajRmTzNyX2dLYXRlekVTd0FQSGo2Zzd3X0VLX3U4cVZhZkxHeE5hcTc4RHRXamdrX0FJbEVra0VE?oc=5",
+      "title": "체인약국 두 자릿수 늘었지만…약국당 매출 12.5% 뒷걸음질",
+      "desc": "체인약국 두 자릿수 늘었지만…약국당 매출 12.5% 뒷걸음질 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eHhjZzVLbnc0NWJKcmVIUm0yZFIzWUNQVkNlazlxbXVrYnFVekprRlZPSFU1RFpOcElGVXpZM1FKdWtoQUNaRjhLdDg5QWZMYmwxc2tn?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2643,57 +2624,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "약사회 \"안전상비약 품목 확대 철회…공공심야약국 확충해야\"",
-      "desc": "약사회 \"안전상비약 품목 확대 철회…공공심야약국 확충해야\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FcW5EY3dHRzlTQ1I5UlNDSnUzaWNMZ0hOXzBJbnRVaEdGZHRSOVZuSFZGNUN2ZC1fZVoycUVBQllWTDZXQWVJbTNLV2Y0czVUNnBMSUNR?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "위고비보다 체중 감소율 35%↑…HK이노엔, 내년 허가 신청",
       "desc": "위고비보다 체중 감소율 35%↑…HK이노엔, 내년 허가 신청 데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54dmxVblVHVm5kYmFCRzZRcjc1d0FtaUtIa3lqZFlrQTlmbURSRFUzVksyYVRVWW9TZWpTLTZQODRmUnRtb1VnT0NiQ0F1aWZB?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "은혜당약국 대표 송재겸 약사 모친상",
-      "desc": "은혜당약국 대표 송재겸 약사 모친상 한국의약통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyMjgyX1dVcmpseEk2UmZtTU14bDVTQ0ZKMnZiOFVwNC1ORGc0QkdtQ3FMMUxWWlhvWlJ0X1BPQTQyOUR3eVZzSXlaQ1NNWHVvbm5WZHMtVm5xak9qejVpWkJWODFyX0gtd2tz?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구",
-      "desc": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구 팜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMmZWXzR3c2MyVXNFNE1sTW9uMFlBTnUwS0pPMDd5aHNyRFdZVmU5eWpJcU9HR2dCUm9JMnZXZkFYWl9WSW9ObkctYzl0bktpUlJEOUI2dTU5cHhOMzRXd1FzRXhFaDY0VzBaRw?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "[영상] 혼자 지내는 이웃, 약국이 살필 수 있다",
-      "desc": "[영상] 혼자 지내는 이웃, 약국이 살필 수 있다 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yRWN1QnRtVFZYbFVaRGZraGtaRC0zRm9OQVBWMkk2cWVYRF9pZnBZSkNSV24yQU5GYkpXa3FvZnowMzJJRFZ0d0Z6c2VRa2d1VnBoYkdINXZ6bkMxenF4RDMxZGZ3WVFvd3dlYg?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시",
-      "desc": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90c2Vqd3piYUlDMWFGV0x0aVF2c3dXM2dYQ0sxMUhWdHFHaUx2cnByODhwU0JSSnlPYXNOdk5IM1dIeHBwRlR5ZG5oQkVGUDNYemJPbjNB?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "[의료·제약 채용] 서울아산병원 내과 당직의·일산병원 정규직 약사 모집",
-      "desc": "[의료·제약 채용] 서울아산병원 내과 당직의·일산병원 정규직 약사 모집 메디포뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FUkJaV0FLVGRhNG9vZUJmcG5QNXhFLXBOa2d6UTJBWV90cVJOdVNRNVhLM09aMUNtZ3VtU2tlSFc3T0pJUzVzTUUwNngxM3AzakpsbVZGREFhdE5JUDFjOHB4Q0Y?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2707,9 +2640,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "부산시약 \"안전상비약 확대 반대…공공심야약국 확충부터\"",
-      "desc": "부산시약 \"안전상비약 확대 반대…공공심야약국 확충부터\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5OENhVWM4Z2o2bXBxQUFyeXBIRWM2dzdXazFFUFpFeHRrMmphZzhjTWtaVFdyZ0tLXzVEcFRVOGtiZ1FMZHVpdTkzVW41Mmtv?oc=5",
+      "title": "약사회 \"안전상비약 품목 확대 철회…공공심야약국 확충해야\"",
+      "desc": "약사회 \"안전상비약 품목 확대 철회…공공심야약국 확충해야\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FcW5EY3dHRzlTQ1I5UlNDSnUzaWNMZ0hOXzBJbnRVaEdGZHRSOVZuSFZGNUN2ZC1fZVoycUVBQllWTDZXQWVJbTNLV2Y0czVUNnBMSUNR?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2723,33 +2656,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "응급의료종사자 이어 병원약사도 투약이력 조회",
-      "desc": "응급의료종사자 이어 병원약사도 투약이력 조회 데일리메디",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83WFNzakEzb3ViZHBtRUlvcmJuVWpyYkw1ZUQtTG1pbFNvdVUwTGtwVEp3ZFhWblNwUFNKcklDRVdsUHZmYjJPeVQ5QXFKZTRPZEowTDR5VllHaFhkUTlvdEM3MUlOQWx3?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "동물용의약품 판매 제한 확대 \"지나친 규제입니다\"",
-      "desc": "동물용의약품 판매 제한 확대 \"지나친 규제입니다\" 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40V29QdlFBeUtkSUhaRHdBMTN3T1dETVI5dVBrN2sxVmZhMXg2LVZwalJjOG5SNkV5Y0NOZEkxRXhOTlA0TzluVWpwUVNuNk9FNlJQeEc2djRHSTI5NjJoRWhHYVcyMTlmaU1sRQ?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가",
-      "desc": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53V3VwcHVSYmhDTDhlUlV4ZmdnZ09BYTA3aF9OMlBuSG9pa2VqdDFudFhvam4wajFLcWxTZEtrNjZxQlJxWmNVNGYyMEhTb216REE1NU13?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "서울시약, 희귀·난치성질환자 10명 위한 약값 지원 나서",
-      "desc": "서울시약, 희귀·난치성질환자 10명 위한 약값 지원 나서 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHYmRuRnRKMk52NkY3QW5UbW02aEZtX3N3MUc1RWFxZkZtYzc3dkVxempzeVRIRlZIZGNsaDJyNnNoSk1Ka1FCNTBZVGdrWXVQ?oc=5",
+      "title": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시",
+      "desc": "휴젤 웰라쥬, 올리브영과 '해리포터 에디션' 4종 출시 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90c2Vqd3piYUlDMWFGV0x0aVF2c3dXM2dYQ0sxMUhWdHFHaUx2cnByODhwU0JSSnlPYXNOdk5IM1dIeHBwRlR5ZG5oQkVGUDNYemJPbjNB?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2763,17 +2672,41 @@
       "reason": "title_rules"
     },
     {
-      "title": "101개사, 기등재 재평가 차수조정·제외 신청...28일 윤곽",
-      "desc": "101개사, 기등재 재평가 차수조정·제외 신청...28일 윤곽 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SVJlejVJZ2N2ODRVRjBWSlJrQlRpcVU1MnhqWWZ5eXhwWnZEbGxyTEVWRHFLbU5kc2tjUEJfdy1oc2VseEd5U0h3NTlILThGNzNUQ1Bn?oc=5",
+      "title": "[의료·제약 채용] 서울아산병원 내과 당직의·일산병원 정규직 약사 모집",
+      "desc": "[의료·제약 채용] 서울아산병원 내과 당직의·일산병원 정규직 약사 모집 메디포뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FUkJaV0FLVGRhNG9vZUJmcG5QNXhFLXBOa2d6UTJBWV90cVJOdVNRNVhLM09aMUNtZ3VtU2tlSFc3T0pJUzVzTUUwNngxM3AzakpsbVZGREFhdE5JUDFjOHB4Q0Y?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래",
-      "desc": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래 팜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTU9KQlVoVE8zRWZsTGp3cDR5dFZQSkViWXFnaDhDT19XSjFDR3VLV2IyeEJ3VVJ2SzN3NTNVaHA1NUtYVUI4V1BBMlh4emk2dUY1bDhUZC1LT3hVWlM1bDU3YlJCYkdyTXJ5TA?oc=5",
+      "title": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구",
+      "desc": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구 팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMmZWXzR3c2MyVXNFNE1sTW9uMFlBTnUwS0pPMDd5aHNyRFdZVmU5eWpJcU9HR2dCUm9JMnZXZkFYWl9WSW9ObkctYzl0bktpUlJEOUI2dTU5cHhOMzRXd1FzRXhFaDY0VzBaRw?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "은혜당약국 대표 송재겸 약사 모친상",
+      "desc": "은혜당약국 대표 송재겸 약사 모친상 한국의약통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyMjgyX1dVcmpseEk2UmZtTU14bDVTQ0ZKMnZiOFVwNC1ORGc0QkdtQ3FMMUxWWlhvWlJ0X1BPQTQyOUR3eVZzSXlaQ1NNWHVvbm5WZHMtVm5xak9qejVpWkJWODFyX0gtd2tz?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "서울시약 \"상비약 품목 확대·24시간 영업 요건 완화 철회를\"",
+      "desc": "서울시약 \"상비약 품목 확대·24시간 영업 요건 완화 철회를\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kV3cwZDBMMXNEVWpHa2dLajRmTzNyX2dLYXRlekVTd0FQSGo2Zzd3X0VLX3U4cVZhZkxHeE5hcTc4RHRXamdrX0FJbEVra0VE?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[영상] 혼자 지내는 이웃, 약국이 살필 수 있다",
+      "desc": "[영상] 혼자 지내는 이웃, 약국이 살필 수 있다 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yRWN1QnRtVFZYbFVaRGZraGtaRC0zRm9OQVBWMkk2cWVYRF9pZnBZSkNSV24yQU5GYkpXa3FvZnowMzJJRFZ0d0Z6c2VRa2d1VnBoYkdINXZ6bkMxenF4RDMxZGZ3WVFvd3dlYg?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2787,9 +2720,41 @@
       "reason": "title_rules"
     },
     {
-      "title": "이연제약, '트롬빈플러스' 5년 독점 총판…비급여 시장 공략",
-      "desc": "이연제약, '트롬빈플러스' 5년 독점 총판…비급여 시장 공략 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uTjNWUUhKNUpyblp2T2tUV2h2SjE1SzJYUlpRVDJhZ3J1cm41d3FXc1NsX0RzUzdoWFhzNkpMQ1VkUHBFSTdKeU5IVmdxbnNNZnRUMU5B?oc=5",
+      "title": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가",
+      "desc": "알츠하이머 신약 '키썬라' 국내 허가...항체치료제 옵션 추가 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53V3VwcHVSYmhDTDhlUlV4ZmdnZ09BYTA3aF9OMlBuSG9pa2VqdDFudFhvam4wajFLcWxTZEtrNjZxQlJxWmNVNGYyMEhTb216REE1NU13?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "101개사, 기등재 재평가 차수조정·제외 신청...28일 윤곽",
+      "desc": "101개사, 기등재 재평가 차수조정·제외 신청...28일 윤곽 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SVJlejVJZ2N2ODRVRjBWSlJrQlRpcVU1MnhqWWZ5eXhwWnZEbGxyTEVWRHFLbU5kc2tjUEJfdy1oc2VseEd5U0h3NTlILThGNzNUQ1Bn?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "동물용의약품 판매 제한 확대 \"지나친 규제입니다\"",
+      "desc": "동물용의약품 판매 제한 확대 \"지나친 규제입니다\" 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40V29QdlFBeUtkSUhaRHdBMTN3T1dETVI5dVBrN2sxVmZhMXg2LVZwalJjOG5SNkV5Y0NOZEkxRXhOTlA0TzluVWpwUVNuNk9FNlJQeEc2djRHSTI5NjJoRWhHYVcyMTlmaU1sRQ?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "부산시약 \"안전상비약 확대 반대…공공심야약국 확충부터\"",
+      "desc": "부산시약 \"안전상비약 확대 반대…공공심야약국 확충부터\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5OENhVWM4Z2o2bXBxQUFyeXBIRWM2dzdXazFFUFpFeHRrMmphZzhjTWtaVFdyZ0tLXzVEcFRVOGtiZ1FMZHVpdTkzVW41Mmtv?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "서울시약, 희귀·난치성질환자 10명 위한 약값 지원 나서",
+      "desc": "서울시약, 희귀·난치성질환자 10명 위한 약값 지원 나서 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHYmRuRnRKMk52NkY3QW5UbW02aEZtX3N3MUc1RWFxZkZtYzc3dkVxempzeVRIRlZIZGNsaDJyNnNoSk1Ka1FCNTBZVGdrWXVQ?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2803,9 +2768,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "25조 비급여 시장 폭주…핀셋 규제로 막을 수 있나",
-      "desc": "25조 비급여 시장 폭주…핀셋 규제로 막을 수 있나 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yWEFfLVotWW90Wlk3eV8tMGFwaGNDcTMzWEY3LUZrZFFhbldXMWhiUEtEeTNhcHR5d0ZUVXdsbDZBeGxRRTJSbFUwR0NlU0F3ZTBSZFBn?oc=5",
+      "title": "이연제약, '트롬빈플러스' 5년 독점 총판…비급여 시장 공략",
+      "desc": "이연제약, '트롬빈플러스' 5년 독점 총판…비급여 시장 공략 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uTjNWUUhKNUpyblp2T2tUV2h2SjE1SzJYUlpRVDJhZ3J1cm41d3FXc1NsX0RzUzdoWFhzNkpMQ1VkUHBFSTdKeU5IVmdxbnNNZnRUMU5B?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2814,6 +2779,38 @@
       "title": "서울시약 “약물관리, 권한 확대 아닌 약사 본연의 직능”",
       "desc": "서울시약 “약물관리, 권한 확대 아닌 약사 본연의 직능” 약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ncWRLa0c4c1pUM3hUeVFtc3B2anh4N3RWaGx0ZmV0bE5DbkdxYWxBVVNfM3dtdkN0S3AySGJzQ1RZUmViQXVJTTY2eDVlYzFmQWJQVGhUODc1UDZzQ0tUVWk2Z1lIdkhxNnhjVA?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래",
+      "desc": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래 팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTU9KQlVoVE8zRWZsTGp3cDR5dFZQSkViWXFnaDhDT19XSjFDR3VLV2IyeEJ3VVJ2SzN3NTNVaHA1NUtYVUI4V1BBMlh4emk2dUY1bDhUZC1LT3hVWlM1bDU3YlJCYkdyTXJ5TA?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "고양시약, 선배·원로 약사 초청해 '선구자 송년회' 개최",
+      "desc": "고양시약, 선배·원로 약사 초청해 '선구자 송년회' 개최 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CTTd1TWhZWkhpRTdBSHo1Ukh4dXl3aG9NNDh4UTlfLVJJU2tCbWhlbHczRVJuWHhUdHkyTzdrYTNXUnRleEtZVkJMM1pLbGptVWY1X2RaaGE0QjZNV21tT29TODU5Rkh6b0pkTg?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "25조 비급여 시장 폭주…핀셋 규제로 막을 수 있나",
+      "desc": "25조 비급여 시장 폭주…핀셋 규제로 막을 수 있나 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yWEFfLVotWW90Wlk3eV8tMGFwaGNDcTMzWEY3LUZrZFFhbldXMWhiUEtEeTNhcHR5d0ZUVXdsbDZBeGxRRTJSbFUwR0NlU0F3ZTBSZFBn?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "\"살고 싶어 시작한 공부\" 3000명 상담으로",
+      "desc": "\"살고 싶어 시작한 공부\" 3000명 상담으로 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVkdQUS00bnljWlNsNFI4WFl5MUx1M1hHV0hDOWc4aWVjeHBYQzNPOGdKODJxUDREeDdpR0xNRURnVEtpTkZPYkp3Y203TGxNOEx5TzJKaFpObTFRMHhVamdzZGNQdkRGWXRGVg?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2835,9 +2832,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목",
-      "desc": "20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUERfcjRHT0dhT3ZiNWVzZnhweEZPVkpuUkRidVdveDZySUtQS1JPdjJVX1FQY3o4NTlva1NxUEVCMXBocXdHY1lJbUtXQXU1TTRfNFpn?oc=5",
+      "title": "교차고용 금지·무약촌 안전상비약법, 29일 본회의 통과 주목",
+      "desc": "교차고용 금지·무약촌 안전상비약법, 29일 본회의 통과 주목 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53ZGxLWkdTVWMtSXBEa0dUNXo0ZXB4UEtkRXA4RFRQQXZQYVFLSTRQVF9FejRELUZCYzltbFh6MmJVSTdNeng2YkRRdkdMMW1lcnBqdk5n?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "연내 처리 탄력…약사·한약사 교차고용 제한법 법사위 상정",
+      "desc": "연내 처리 탄력…약사·한약사 교차고용 제한법 법사위 상정 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FNW05QVJjYXhwQkhUTzhTUG9xRHVYVXlvRTZaOGlLMEo4UzFybXc4TTJSeFZBWmkwbU1RbG1TRF9DUHgwR1A0YjJ4djAybGhP?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2851,33 +2856,33 @@
       "reason": "title_rules"
     },
     {
-      "title": "고양시약, 선배·원로 약사 초청해 '선구자 송년회' 개최",
-      "desc": "고양시약, 선배·원로 약사 초청해 '선구자 송년회' 개최 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CTTd1TWhZWkhpRTdBSHo1Ukh4dXl3aG9NNDh4UTlfLVJJU2tCbWhlbHczRVJuWHhUdHkyTzdrYTNXUnRleEtZVkJMM1pLbGptVWY1X2RaaGE0QjZNV21tT29TODU5Rkh6b0pkTg?oc=5",
+      "title": "서울시醫 \"약사 업무범위 확대 조례안 철회하라\"",
+      "desc": "서울시醫 \"약사 업무범위 확대 조례안 철회하라\" 의협신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxdWtrQkI5R0hHR2JxcTVLcS1FWjVWS2c3ajd6RUs3OVlZb21ESUl1NnA4d2JrOF90RDRSTkpYSkV4dlFCdDl6ZW5nb3Q2bGNXNGtWczlWNzVtN1JxdXZHTkVVcTFDaTRvbVByajZreWIydw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "\"살고 싶어 시작한 공부\" 3000명 상담으로",
-      "desc": "\"살고 싶어 시작한 공부\" 3000명 상담으로 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVkdQUS00bnljWlNsNFI4WFl5MUx1M1hHV0hDOWc4aWVjeHBYQzNPOGdKODJxUDREeDdpR0xNRURnVEtpTkZPYkp3Y203TGxNOEx5TzJKaFpObTFRMHhVamdzZGNQdkRGWXRGVg?oc=5",
+      "title": "20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목",
+      "desc": "20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUERfcjRHT0dhT3ZiNWVzZnhweEZPVkpuUkRidVdveDZySUtQS1JPdjJVX1FQY3o4NTlva1NxUEVCMXBocXdHY1lJbUtXQXU1TTRfNFpn?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "혁신형제약사 선정…7곳은 컴백, 바이오벤처는 '0'",
-      "desc": "혁신형제약사 선정…7곳은 컴백, 바이오벤처는 '0' 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WWDcwd0NMY01sd2l4VlpCOVdyblAyYWtRY2RWczNXeVVzb3dUajRjY3cxZ3MzeXRfX0NsUU5HRFVNekI3V0N3VHBhVy1mZWdsOGFSaGVTSUNjWi1uUkcxYtIBeEFVX3lxTE40cC1PclpGdlVDbWl5MFRpaDJ3cEVaWEpCOXFmaXdLS3dGbFl0SHE2bHhyYTQ3U1pwR1lfZThSQlREMDVweldFc0wwQm9CMDZObHRiWnc4U0hTeWR6OG9XXzVhSFR6c2pBckR5cURqN1VIOThuaHktOQ?oc=5",
+      "title": "[박정빈 약사의 비밀노트 시즌2] 골다공증 치료제2",
+      "desc": "[박정빈 약사의 비밀노트 시즌2] 골다공증 치료제2 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSkVpQ1ZrQU9EZEt2SmNPTGNWRjRpOHJCZjIyaFNPdm5TLXdrSUFGdHo2eE01LV9sZkpud3JBeExhcklIcEJiWmQ5Z0s5cTNPcHRjN0wwNzdISFhwOS1aZkNhYVRyZkt5Tm5COQ?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "공정위, 아주대의료원 의약품 7600억 몰아주기 '정조준'",
-      "desc": "공정위, 아주대의료원 의약품 7600억 몰아주기 '정조준' 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRjBqNGlSb2R1ZTZLVXhKdE84bVBBWjN2TFlFU3ZSZndfSF9UV2FLMU9YcE1uQnJDUGluWlhib2lGWEtOUHVmMnZ1OEtjWm5ScElmUVpB?oc=5",
+      "title": "임상자료 위·변조 땐 즉시 중단·영향평가 의무화…입법 시동",
+      "desc": "임상자료 위·변조 땐 즉시 중단·영향평가 의무화…입법 시동 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkejdQN3UwSXlyX2JxcFZsb3UxVXEtWFp0TVVHNmx6MEkyVUwydnBJa01qc0RrMzlxVkVXdktxb2txTE51cXR4QmNsSnhiRElp?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2891,6 +2896,14 @@
       "reason": "title_rules"
     },
     {
+      "title": "혁신형제약사 선정…7곳은 컴백, 바이오벤처는 '0'",
+      "desc": "혁신형제약사 선정…7곳은 컴백, 바이오벤처는 '0' 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WWDcwd0NMY01sd2l4VlpCOVdyblAyYWtRY2RWczNXeVVzb3dUajRjY3cxZ3MzeXRfX0NsUU5HRFVNekI3V0N3VHBhVy1mZWdsOGFSaGVTSUNjWi1uUkcxYtIBeEFVX3lxTE40cC1PclpGdlVDbWl5MFRpaDJ3cEVaWEpCOXFmaXdLS3dGbFl0SHE2bHhyYTQ3U1pwR1lfZThSQlREMDVweldFc0wwQm9CMDZObHRiWnc4U0hTeWR6OG9XXzVhSFR6c2pBckR5cURqN1VIOThuaHktOQ?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
       "title": "현직 약사가 콕 집어주는 영양제 똑똑하게 고르는 법",
       "desc": "현직 약사가 콕 집어주는 영양제 똑똑하게 고르는 법 주간현대",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mV1ZDLTRTbW1kQ3lPcG9HSVY5eWRpSzlTaG43S0lqREdfZmw1a1BBai1zdVJraFVuNzB6Q0M2X3ZzSXc?oc=5",
@@ -2899,9 +2912,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울시醫 \"약사 업무범위 확대 조례안 철회하라\"",
-      "desc": "서울시醫 \"약사 업무범위 확대 조례안 철회하라\" 의협신문",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxdWtrQkI5R0hHR2JxcTVLcS1FWjVWS2c3ajd6RUs3OVlZb21ESUl1NnA4d2JrOF90RDRSTkpYSkV4dlFCdDl6ZW5nb3Q2bGNXNGtWczlWNzVtN1JxdXZHTkVVcTFDaTRvbVByajZreWIydw?oc=5",
+      "title": "공정위, 아주대의료원 의약품 7600억 몰아주기 '정조준'",
+      "desc": "공정위, 아주대의료원 의약품 7600억 몰아주기 '정조준' 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRjBqNGlSb2R1ZTZLVXhKdE84bVBBWjN2TFlFU3ZSZndfSF9UV2FLMU9YcE1uQnJDUGluWlhib2lGWEtOUHVmMnZ1OEtjWm5ScElmUVpB?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[팜리쿠르트] 비티젠, 제조·품질관리약사 모집…송도 근무",
+      "desc": "[팜리쿠르트] 비티젠, 제조·품질관리약사 모집…송도 근무 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zczQ3a2lsY1VsM1l0d3Q4MWk1NEFvbmxJT1hfMzg2SWlqbVcwa2dTSUhNMlRXOXVONjhTT252eDB6OUZ0LWdPZ2NMVjNOVFNSbnRlYkRKVGRua0s3Sy1aRWJrWFI?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -2923,33 +2944,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "[박정빈 약사의 비밀노트 시즌2] 골다공증 치료제2",
-      "desc": "[박정빈 약사의 비밀노트 시즌2] 골다공증 치료제2 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSkVpQ1ZrQU9EZEt2SmNPTGNWRjRpOHJCZjIyaFNPdm5TLXdrSUFGdHo2eE01LV9sZkpud3JBeExhcklIcEJiWmQ5Z0s5cTNPcHRjN0wwNzdISFhwOS1aZkNhYVRyZkt5Tm5COQ?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "국산 비만약·CAR-T 탄생…K-신약, 글로벌 상업화 속도",
-      "desc": "국산 비만약·CAR-T 탄생…K-신약, 글로벌 상업화 속도 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNbC1XM3lCdEdDb2tnbW9XTjVBWjB1TmRnbnZpUTJ6RHB3TWtPNWpzMnRiRGNtREg3M3JoQ0o4d2FOWHZoYlVHYmdXRmtuM05Oa0VYZHZ3?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "대웅제약, '4D 심포지엄'…최신 치료 전략 공유",
-      "desc": "대웅제약, '4D 심포지엄'…최신 치료 전략 공유 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mdE1jWGljb29aN2x5SVhmTThLSktiZ05KckNXVjNMenc5dmNVSWNfTDBZV0xJZ1l3bldaMk5KMzM5MTdHQWI4Y0Zqdkd3WjlN?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "[팜리쿠르트] 비티젠, 제조·품질관리약사 모집…송도 근무",
-      "desc": "[팜리쿠르트] 비티젠, 제조·품질관리약사 모집…송도 근무 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zczQ3a2lsY1VsM1l0d3Q4MWk1NEFvbmxJT1hfMzg2SWlqbVcwa2dTSUhNMlRXOXVONjhTT252eDB6OUZ0LWdPZ2NMVjNOVFNSbnRlYkRKVGRua0s3Sy1aRWJrWFI?oc=5",
+      "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
+      "desc": "최근 유튜브 채널 ‘지식의 맛’에 출연한 황해연 약사는 설탕 섭취에 주의해야 한다고 강조했다. 황해연 약사는 “침묵의 살인자인 설탕 섭취에 주의해야 한다”며 “특히 나도 모르는 사이에 과다 섭취할 수 있어...",
+      "url": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3701,17 +3698,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "강원도약 \"약물 운전 규제 강화, 편의점 약 확대는 모순\"",
-      "desc": "강원특별자치도약사회(회장 이효선)가 정부의 약물운전 안전관리 강화 정책과 안전상비의약품 품목 확대 방침 간 일관성이 부족하다고 지적하고 나섰다. 강원도약사회는 24일 성명서를 통해 지난 22일 규제합리화위원회가...",
-      "url": "https://www.dailypharm.com/user/news/346110?REFERER=NP",
+      "title": "고려 불교공예의 정수 '구례 천은사 금동불감' 국보 지정",
+      "desc": "불감 내부 정면에는 비로자나불과 협시보살, 십대제자 등이 배치됐으며 왼쪽 벽에는 약사여래삼존, 오른쪽... 아미타여래좌상에서 발견된 조성발원문을 통해 제작 연대와 참여 조각승, 석가·약사·아미타여래의 구성...",
+      "url": "https://www.tournews21.com/news/articleView.html?idxno=151110",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "고려 불교공예의 정수 '구례 천은사 금동불감' 국보 지정",
-      "desc": "불감 내부 정면에는 비로자나불과 협시보살, 십대제자 등이 배치됐으며 왼쪽 벽에는 약사여래삼존, 오른쪽... 아미타여래좌상에서 발견된 조성발원문을 통해 제작 연대와 참여 조각승, 석가·약사·아미타여래의 구성...",
-      "url": "https://www.tournews21.com/news/articleView.html?idxno=151110",
+      "title": "강원도약 \"약물 운전 규제 강화, 편의점 약 확대는 모순\"",
+      "desc": "강원특별자치도약사회(회장 이효선)가 정부의 약물운전 안전관리 강화 정책과 안전상비의약품 품목 확대 방침 간 일관성이 부족하다고 지적하고 나섰다. 강원도약사회는 24일 성명서를 통해 지난 22일 규제합리화위원회가...",
+      "url": "https://www.dailypharm.com/user/news/346110?REFERER=NP",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3741,9 +3738,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울시, ‘약자동행’ 우수 자치구 시상…관악구 ‘100세 약손’ 최우수",
-      "desc": "취약계층 고령 1인 가구의 다제약물 복용 문제를 개선하기 위해 약사가 직접 가정을 찾아 AI 기반 약물분석 리포트로 맞춤형 복약 관리를 제공하며 자기주도적 건강관리를 도왔다. 우수사업은 지역 편의점 틈새 직무로...",
-      "url": "https://www.etoday.co.kr/news/view/2664975",
+      "title": "홀몸 어르신 약 챙기고 느린학습자 일자리 돕고…서울시 '약자동행' 확...",
+      "desc": "홀로 사는 어르신에게 약사가 직접 찾아가 복용하는 약을 점검하고, 일해본 경험이 없는 경계선지능... 여러 종류의 약을 복용하는 취약계층 홀몸 어르신의 집에 약사가 직접 방문해 인공지능(AI) 기반 약물분석 리포트를...",
+      "url": "https://www.news1.kr/local/moi/6397345",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3757,17 +3754,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\"",
-      "desc": "강동구약사회가 정부의 안전상비의약품 품목 및 판매처 확대 방침에 반대하며 정책 추진 중단을 촉구했다. 약국 외 의약품 판매 확대가 국민 의약품 안전관리체계를 약화시킬 수 있다는 이유에서다. 강동구약사회(회장...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552052",
+      "title": "서울시, ‘약자동행’ 우수 자치구 시상…관악구 ‘100세 약손’ 최우수",
+      "desc": "취약계층 고령 1인 가구의 다제약물 복용 문제를 개선하기 위해 약사가 직접 가정을 찾아 AI 기반 약물분석 리포트로 맞춤형 복약 관리를 제공하며 자기주도적 건강관리를 도왔다. 우수사업은 지역 편의점 틈새 직무로...",
+      "url": "https://www.etoday.co.kr/news/view/2664975",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "홀몸 어르신 약 챙기고 느린학습자 일자리 돕고…서울시 '약자동행' 확...",
-      "desc": "홀로 사는 어르신에게 약사가 직접 찾아가 복용하는 약을 점검하고, 일해본 경험이 없는 경계선지능... 여러 종류의 약을 복용하는 취약계층 홀몸 어르신의 집에 약사가 직접 방문해 인공지능(AI) 기반 약물분석 리포트를...",
-      "url": "https://www.news1.kr/local/moi/6397345",
+      "title": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\"",
+      "desc": "강동구약사회가 정부의 안전상비의약품 품목 및 판매처 확대 방침에 반대하며 정책 추진 중단을 촉구했다. 약국 외 의약품 판매 확대가 국민 의약품 안전관리체계를 약화시킬 수 있다는 이유에서다. 강동구약사회(회장...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552052",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3797,17 +3794,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "약사회 “편의점약 확대 방침 즉각 철회…공공심야약국 우선”",
-      "desc": "대한약사회가 정부의 안전상비의약품 품목 및 판매처 확대 방침에 강력히 반발하며 즉각적인 철회를 촉구했다. 대한약사회는 성명을 내고 지난 22일 규제합리화위원회가 발표한 안전상비의약품 품목 및 판매처 확대...",
-      "url": "http://www.whosaeng.com/176464",
+      "title": "부산시약, 안전상비약 확대 반대 \"공공약료 강화가 우선\"",
+      "desc": "부산시약사회가 정부의 안전상비의약품 품목 및 판매처 확대 추진에 반대 입장을 밝혔다. 품목 확대를 논의하기에 앞서 현행 판매제도의 관리 실태와 안전성을 점검하고, 공공심야약국 등 약사의 전문적인 관리가 가능한...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552041",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "부산시약, 안전상비약 확대 반대 \"공공약료 강화가 우선\"",
-      "desc": "부산시약사회가 정부의 안전상비의약품 품목 및 판매처 확대 추진에 반대 입장을 밝혔다. 품목 확대를 논의하기에 앞서 현행 판매제도의 관리 실태와 안전성을 점검하고, 공공심야약국 등 약사의 전문적인 관리가 가능한...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552041",
+      "title": "약사회 “편의점약 확대 방침 즉각 철회…공공심야약국 우선”",
+      "desc": "대한약사회가 정부의 안전상비의약품 품목 및 판매처 확대 방침에 강력히 반발하며 즉각적인 철회를 촉구했다. 대한약사회는 성명을 내고 지난 22일 규제합리화위원회가 발표한 안전상비의약품 품목 및 판매처 확대...",
+      "url": "http://www.whosaeng.com/176464",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3821,14 +3818,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울시약, 희귀난치질환자 의약품 구입비 지원",
-      "desc": "서울시약사회가 경제적 어려움으로 희귀·난치성질환 치료에 부담을 겪는 저소득층 환자들에게 의약품 구입비를 지원한다. 서울시약사회(회장 김위학)는 한국희귀필수의약품센터(원장 김영림)가 추진하는 '2026년...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552038",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\"",
       "desc": "규제합리화위원회의 안전상비의약품 품목·판매처 확대에 강동구약사회(회장 신민경)가 성명을 내고, 추진 중단을 촉구했다. 구약사회는 24일 \"법률 개정을 통해 판매처 확대의 길을 열고, 규제합리화위원회를 통해 품목...",
       "url": "https://new.dailypharm.com/user/news/346098?REFERER=NP",
@@ -3837,9 +3826,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "식품·뷰티·의료기기까지…전통에 ‘새로운 성장 동력’을 더하다 [건...",
-      "desc": "1897년 창립해 내년 130주년을 앞둔 국내 최장수 제약사 동화약품의 성장 지도가 바뀌고 있다. 오랜 기간... 공간, 약사 상담 기능을 갖췄다. 2023년 인수 당시 제시한 동남아시아 헬스앤뷰티 거점 전략을 구체화한 것으로...",
-      "url": "https://www.hani.co.kr/arti/hanihealth/pharm/1293479.html",
+      "title": "서울시약, 희귀난치질환자 의약품 구입비 지원",
+      "desc": "서울시약사회가 경제적 어려움으로 희귀·난치성질환 치료에 부담을 겪는 저소득층 환자들에게 의약품 구입비를 지원한다. 서울시약사회(회장 김위학)는 한국희귀필수의약품센터(원장 김영림)가 추진하는 '2026년...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552038",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -3848,6 +3837,14 @@
       "title": "약국처럼 기타 식품판매업자도 건기식 영업신고 면제 추진",
       "desc": "현행법상 건강기능식품을 판매하려면 시설기준을 갖춰 지자체장에게 영업신고를 해야 하지만, 약사법에 따라 개설등록한 약국은 강화된 기준을 적용받는다는 점을 고려해 신고 의무가 면제되고 있다. 한 의원은 기타...",
       "url": "http://www.medisobizanews.com/news/articleView.html?idxno=145972",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "식품·뷰티·의료기기까지…전통에 ‘새로운 성장 동력’을 더하다 [건...",
+      "desc": "1897년 창립해 내년 130주년을 앞둔 국내 최장수 제약사 동화약품의 성장 지도가 바뀌고 있다. 오랜 기간... 공간, 약사 상담 기능을 갖췄다. 2023년 인수 당시 제시한 동남아시아 헬스앤뷰티 거점 전략을 구체화한 것으로...",
+      "url": "https://www.hani.co.kr/arti/hanihealth/pharm/1293479.html",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -4141,17 +4138,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래",
-      "desc": "약사가 퇴근해 불이 꺼진 뒤 약장 사이를 오가며 실물 재고를 살피는 모습은 더 이상 공상과학 영화 속 장면이 아니다. 약국 현장의 반복적인 업무를 덜어내고 약사가 본연의 복약지도와 환자 상담에 더욱 집중할 수 있는...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309238",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구",
-      "desc": "서울특별시약사회(회장 김위학)는 24일 입장문을 내고 정부가 규제합리화위원회를 통해 안전상비의약품을... 서울특별시약사회는 정부가 규제합리화위원회를 통해 안전상비의약품을 현행 11개 품목에서 최대 20개...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309241",
+      "title": "[칼럼] 헬스케어산업 미래를 바꾸는 바로팜의 플랫폼 혁명",
+      "desc": "약국은 의약품이 환자에게 전달되는 마지막 관문이자 제약산업의 가치가 완성되는 현장이다. 전국 2만4000여 곳의 약국과 수많은 제약사·의약품 도매업체가 맞물려 움직이는 이 거대한 유통망을 하나의 디지털...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309080",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -4165,17 +4154,25 @@
       "reason": "title_rules"
     },
     {
-      "title": "[칼럼] 헬스케어산업 미래를 바꾸는 바로팜의 플랫폼 혁명",
-      "desc": "약국은 의약품이 환자에게 전달되는 마지막 관문이자 제약산업의 가치가 완성되는 현장이다. 전국 2만4000여 곳의 약국과 수많은 제약사·의약품 도매업체가 맞물려 움직이는 이 거대한 유통망을 하나의 디지털...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309080",
+      "title": "[2027 제약바이오 전망] 격변하는 글로벌 시장…K바이오 돌파구 찾기",
+      "desc": "국내에서는 제네릭(복제약) 약가 개편에 따른 제약사들의 수익성 확보가 주요 경영 과제로 떠오르고 있다.... ▲ 제네릭 약가 인하 본격화…제약사 수익성 방어 과제 내년 4월부터 건강보험에 등재된 의약품의 약가가...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308466",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "[2027 제약바이오 전망] 격변하는 글로벌 시장…K바이오 돌파구 찾기",
-      "desc": "국내에서는 제네릭(복제약) 약가 개편에 따른 제약사들의 수익성 확보가 주요 경영 과제로 떠오르고 있다.... ▲ 제네릭 약가 인하 본격화…제약사 수익성 방어 과제 내년 4월부터 건강보험에 등재된 의약품의 약가가...",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308466",
+      "title": "서울시약사회, 안전상비약 확대 대신 공공심야약국 확충 촉구",
+      "desc": "서울특별시약사회(회장 김위학)는 24일 입장문을 내고 정부가 규제합리화위원회를 통해 안전상비의약품을... 서울특별시약사회는 정부가 규제합리화위원회를 통해 안전상비의약품을 현행 11개 품목에서 최대 20개...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309241",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "낮엔 환자 안내, 밤엔 재고 조사...피지컬 AI가 여는 약국의 미래",
+      "desc": "약사가 퇴근해 불이 꺼진 뒤 약장 사이를 오가며 실물 재고를 살피는 모습은 더 이상 공상과학 영화 속 장면이 아니다. 약국 현장의 반복적인 업무를 덜어내고 약사가 본연의 복약지도와 환자 상담에 더욱 집중할 수 있는...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309238",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -4189,17 +4186,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "특허소송 이기면 끝? 제네릭 시장 진입까지 곳곳에 복병",
-      "desc": "오리지널 의약품의 시장 독점력을 유지하려는 제약사와 특허 장벽을 넘어 조기 시장 진입을 노리는 후발 제약사 간 경쟁이 올해도 치열하게 전개됐다. 하나의 특허에 수십 곳의 제약사가 도전하는가 하면 수년간의 법정...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551759",
+      "title": "[칼럼] 폴리코사놀: 또 하나의 기능성, 혈압조절",
+      "desc": "이미 고혈압이나 이상지질혈증 치료제를 복용하고 있다면 폴리코사놀을 포함한 건강기능식품을 추가로 섭취하기 전에 반드시 의사나 약사와 상담해야 한다. 혈액응고장애가 있거나 수술을 앞둔 사람도 전문가의 확인이...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309242",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "[칼럼] 폴리코사놀: 또 하나의 기능성, 혈압조절",
-      "desc": "이미 고혈압이나 이상지질혈증 치료제를 복용하고 있다면 폴리코사놀을 포함한 건강기능식품을 추가로 섭취하기 전에 반드시 의사나 약사와 상담해야 한다. 혈액응고장애가 있거나 수술을 앞둔 사람도 전문가의 확인이...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309242",
+      "title": "특허소송 이기면 끝? 제네릭 시장 진입까지 곳곳에 복병",
+      "desc": "오리지널 의약품의 시장 독점력을 유지하려는 제약사와 특허 장벽을 넘어 조기 시장 진입을 노리는 후발 제약사 간 경쟁이 올해도 치열하게 전개됐다. 하나의 특허에 수십 곳의 제약사가 도전하는가 하면 수년간의 법정...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551759",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -4216,14 +4213,6 @@
       "title": "의사 눈치 보느라 퇴보한 원격진료",
       "desc": "하지만 정부와 국회가 의사·약사단체의 눈치를 보느라 세계적 수준의 정보통신기술(ICT)과 물류 인프라를 갖추고도 비대면진료의 장점을 스스로 제한했다는 비판이 나오고 있다. 초진 환자는 원칙적으로 거주지와 같은...",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01643286645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "“10대들, 감기약 환각 파티” 이 방지법이 불러온 약국 전쟁",
-      "desc": "kr/plus/series/370 “✕드림 있나요?” 서울 강남역 12번 출구 근처에서 으뜸약국을 운영하는 약사... ‘약사의 미래를 준비하는 모임(약준모)’ 박현진 회장은 “액상 감기약 판콜을 청소년들이 오·남용하는 일이...",
-      "url": "https://www.joongang.co.kr/article/25490419",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5767,17 +5756,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "대구시약 \"안전상비약 품목·판매처 확대 방침 즉각 철회하라\"",
-      "desc": "대구시약 \"안전상비약 품목·판매처 확대 방침 즉각 철회하라\" 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LM2dXWG5McFhJSno0RVBTN3M3dS02anY1VF96Mk9aVVlHNUtSSWpGblhQdmdlRExYemlrcmRXaWprR3Q4dWFsMm43SWVfM21ZemctUnUyT2N5aGdxRm9ZNXVZMnFvSVNMMEY3Xw?oc=5",
+      "title": "약사회, 규제합리화위 직격…\"환자 안전마저 규제완화\"",
+      "desc": "약사회, 규제합리화위 직격…\"환자 안전마저 규제완화\" 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMFg1dHJkSzNLZGtNWFppakozQkRtLXVBa0NrVzVuS2VQd0FoRHJ3ckM3M21DRFpqMDZwYWw2Q292cm1XV1VFa05vTjBza1RERmgtZEhSMFVHTE5XaWZDOVNNcjNlcnc4Y3R5Mw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "약사회, 규제합리화위 직격…\"환자 안전마저 규제완화\"",
-      "desc": "약사회, 규제합리화위 직격…\"환자 안전마저 규제완화\" 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMFg1dHJkSzNLZGtNWFppakozQkRtLXVBa0NrVzVuS2VQd0FoRHJ3ckM3M21DRFpqMDZwYWw2Q292cm1XV1VFa05vTjBza1RERmgtZEhSMFVHTE5XaWZDOVNNcjNlcnc4Y3R5Mw?oc=5",
+      "title": "대구시약 \"안전상비약 품목·판매처 확대 방침 즉각 철회하라\"",
+      "desc": "대구시약 \"안전상비약 품목·판매처 확대 방침 즉각 철회하라\" 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LM2dXWG5McFhJSno0RVBTN3M3dS02anY1VF96Mk9aVVlHNUtSSWpGblhQdmdlRExYemlrcmRXaWprR3Q4dWFsMm43SWVfM21ZemctUnUyT2N5aGdxRm9ZNXVZMnFvSVNMMEY3Xw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5791,9 +5780,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "수원시약, 김승원 의원에 약사회 4대 현안 건의",
-      "desc": "수원시약, 김승원 의원에 약사회 4대 현안 건의 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCTVBqVExnTXVoa0VqbWJieFNqbE5qUnUzMHZxemN4ZzhOY1VNYUdCa1dIRzY0Ti00azJGQS1kRTNkRVBCeTcwSHVKZGo3ZHB4?oc=5",
+      "title": "충북도약 “안전상비의약품 품목 확대는 국민 안전 포기 선언”",
+      "desc": "충북도약 “안전상비의약품 품목 확대는 국민 안전 포기 선언” 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FajdkcUpnVFJCT3A3TmFFd0RGRVhmU1lQY2lZWmEtMXVCdTJVQzRRbFdfVFRMTS1IQ095bTV1RC1LQUdIYk5MZFVvc3htTl93RGc1WmNNVDJjVWN1aEZXV3l6NmMteUE2NEU0Zg?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5802,14 +5791,6 @@
       "title": "인천광역시여약사회, 이웃사랑 성금 2,000만원 전달",
       "desc": "인천광역시여약사회, 이웃사랑 성금 2,000만원 전달 인천신문",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UzM3NzU0Wll5WERZSkRMT1lFbktZdElMenQ5ZXhld2VuOThrNGhLR0RNWm0zMXdKZ21rVlRpRzdVVUFBaHlOUE1GY0kxdDVDRGtHZWI5WFBtdlJaeTc0UHFQdXIxcGEzM2NXdFZMYVM2ZEtTWXfSAXhBVV95cUxOaVlUalBkcDlTOTU5VGhRb2lGb3BiaGFVWTZBVjN3RUhLMXhKTVp0ektJV3U5MjZXZ252V3h5bHZ2bDBjdkp0Z3A0SHY5M1J5T09QZjV5Yk5qcFZyTS1zNFhnRUw4Z3ktV1ZjSVloVThsYVliM21uMnU?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "충북도약 “안전상비의약품 품목 확대는 국민 안전 포기 선언”",
-      "desc": "충북도약 “안전상비의약품 품목 확대는 국민 안전 포기 선언” 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FajdkcUpnVFJCT3A3TmFFd0RGRVhmU1lQY2lZWmEtMXVCdTJVQzRRbFdfVFRMTS1IQ095bTV1RC1LQUdIYk5MZFVvc3htTl93RGc1WmNNVDJjVWN1aEZXV3l6NmMteUE2NEU0Zg?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5826,6 +5807,14 @@
       "title": "서울시약, 안전상비약 20개 확대·영업 요건 완화 반대",
       "desc": "서울시약, 안전상비약 20개 확대·영업 요건 완화 반대 약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMV81UXpVME9oRmtCTGFiLTcxT0VneEtqazltSENSN09PNHFUdThrMHlaWXRaLUc5VW1MUU81NDdBRnpZXzJheEhXd3BWcVBDamtvRDR3c1ZVWVNKWmJuOWVvUVlST1cyLTBrWA?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "수원시약, 김승원 의원에 약사회 4대 현안 건의",
+      "desc": "수원시약, 김승원 의원에 약사회 4대 현안 건의 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCTVBqVExnTXVoa0VqbWJieFNqbE5qUnUzMHZxemN4ZzhOY1VNYUdCa1dIRzY0Ti00azJGQS1kRTNkRVBCeTcwSHVKZGo3ZHB4?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5863,14 +5852,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "충남도약 \"상비약 품목 확대 앞세운 정부 졸속 행정 규탄\"",
-      "desc": "충남도약 \"상비약 품목 확대 앞세운 정부 졸속 행정 규탄\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiODVBXzhuOWdnZjdTSnBrdFo2Y3RaamtwcFJFRGdfdXpZNl9GbEEyMmp2ZlJLbS1XUG1DQkxRdTQ3WmlDdnBGMmF6dWRQR0JMOHk1VHJB?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "서울시약사회, 희귀·난치성 질환자에 의약품 구입비 전달",
       "desc": "서울시약사회, 희귀·난치성 질환자에 의약품 구입비 전달 팜뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidGMwVDBjSnBzYmJOUXdHdmNZS1ktSmJiRUdkQ3FGVVRnbFF6d2lnWTZJVm05WlR2M3VCSUJjb3BXTHhlTUZlN2RmZktTeFJULUtVSW0xQ2xqbGRPLUl4cUhtd3VoQzZYV2QyQQ?oc=5",
@@ -5882,6 +5863,14 @@
       "title": "“약국은 의약품 판매장이 아니다”…광주 약사회, 창고형약국 반발",
       "desc": "“약국은 의약품 판매장이 아니다”…광주 약사회, 창고형약국 반발 전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MQTFZQ2dEYVRfVmNXNEttVmxROGdscUw4ZXEwMlFBWEx3X0dWNXliYnl3Y3NmUlRZWFk1MERiWnh0Zm9CaUd4ZjA0eXc0SE5xUFNiVUM0elV4b3Vhb3drVGVSWE9VRkxLXy1RX0d1WQ?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "충남도약 \"상비약 품목 확대 앞세운 정부 졸속 행정 규탄\"",
+      "desc": "충남도약 \"상비약 품목 확대 앞세운 정부 졸속 행정 규탄\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiODVBXzhuOWdnZjdTSnBrdFo2Y3RaamtwcFJFRGdfdXpZNl9GbEEyMmp2ZlJLbS1XUG1DQkxRdTQ3WmlDdnBGMmF6dWRQR0JMOHk1VHJB?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5903,25 +5892,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "약사회 \"편의점약 확대 규탄, 공공심야약국 확충해야\"",
-      "desc": "약사회 \"편의점약 확대 규탄, 공공심야약국 확충해야\" 메디파나뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLOUZTVm9hamwxTkNCQWtXSTFIaENVYW9sek9wN3lUVkFhTEYzVUFseUZhWUVDM2ZzUW5zZ3pjeVJqakM0QjZaVlk5VEhmcXpVN0RWM0pKS1hjSUoyaUpUYVdfa0NseTRrcTIw?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "대전시약 \"국민 안전 위협 의약품 규제 완화 즉각 중단하라\"",
-      "desc": "대전시약 \"국민 안전 위협 의약품 규제 완화 즉각 중단하라\" 데일리팜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42Y194THpINmh3LW9LRWg1dFNwWkZrQnNnSTNwSUl6YjM1WlBGX3JHYmxzbzMxNEs0NjFuaDJSUWNkcWpUN2xOTktHTHFqWXBMcXFZMHhn?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "서울시약, 저소득 희귀난치성질환자 10명에 의약품구입비 후원",
-      "desc": "서울시약, 저소득 희귀난치성질환자 10명에 의약품구입비 후원 한국의약통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZW1JY2F5Q0JwWGItY0FISHdUcWEtNXA2YmNMLTh2UVo0dm12UTNsTjdIQmcweE9QaXppMFQyblBjYzloV0RXdnIxZjdSR3d3U0t0eks4NmtCRlZORTcyQ2k2bnlBOHdOMDFv?oc=5",
+      "title": "경기도약 \"안전상비약 20개 확대는 전시 행정\"",
+      "desc": "경기도약 \"안전상비약 20개 확대는 전시 행정\" 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aQ012Q05GNk9kZVNGeW5IVHlqOVU1STBocFJhYjR6Q2FidDhHWTluMV9wbjZTT0staTN0bVRidmpBTEZGR3ZjYVNQSUJ4QlNrdkxydjh3?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5935,17 +5908,25 @@
       "reason": "title_rules"
     },
     {
-      "title": "약사회, 전국 회원약국에 '약국 외 의약품 인도 보류' 권고",
-      "desc": "약사회, 전국 회원약국에 '약국 외 의약품 인도 보류' 권고 뉴스더보이스헬스케어",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HQk9tUlBzbno5UzJSclBUUF9yRWl0WFFqWHdaLXBlcTBkdExNYnRhN1JTSUFSOXVqSGdzM2xsZmc2ajJ4SThNU2EyR19hd0VMZHJaTVdNZktlbkcyNjZoVHRaakZfbC1EY0JxdmZYVQ?oc=5",
+      "title": "약사회 \"편의점약 확대 규탄, 공공심야약국 확충해야\"",
+      "desc": "약사회 \"편의점약 확대 규탄, 공공심야약국 확충해야\" 메디파나뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLOUZTVm9hamwxTkNCQWtXSTFIaENVYW9sek9wN3lUVkFhTEYzVUFseUZhWUVDM2ZzUW5zZ3pjeVJqakM0QjZaVlk5VEhmcXpVN0RWM0pKS1hjSUoyaUpUYVdfa0NseTRrcTIw?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "상비약 판매 규제 완화 추진에 전남도약 \"국민건강 위협\" 성명",
-      "desc": "상비약 판매 규제 완화 추진에 전남도약 \"국민건강 위협\" 성명 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvODlPZWRvQlQ1X21JaElNSm05RUJNOXpnZE94OGhJLXNkM3ZZajhRUXRFZFI1UWxxOGpwWlE5VHd1TGpZMVRYTTVLamNHcV9WOXJmVUhXSmVpb3BsUHFoRWU2c1pEWEVjTXJrcA?oc=5",
+      "title": "서울시약, 저소득 희귀난치성질환자 10명에 의약품구입비 후원",
+      "desc": "서울시약, 저소득 희귀난치성질환자 10명에 의약품구입비 후원 한국의약통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZW1JY2F5Q0JwWGItY0FISHdUcWEtNXA2YmNMLTh2UVo0dm12UTNsTjdIQmcweE9QaXppMFQyblBjYzloV0RXdnIxZjdSR3d3U0t0eks4NmtCRlZORTcyQ2k2bnlBOHdOMDFv?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "약사회, 전국 회원약국에 '약국 외 의약품 인도 보류' 권고",
+      "desc": "약사회, 전국 회원약국에 '약국 외 의약품 인도 보류' 권고 뉴스더보이스헬스케어",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HQk9tUlBzbno5UzJSclBUUF9yRWl0WFFqWHdaLXBlcTBkdExNYnRhN1JTSUFSOXVqSGdzM2xsZmc2ajJ4SThNU2EyR19hd0VMZHJaTVdNZktlbkcyNjZoVHRaakZfbC1EY0JxdmZYVQ?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5959,9 +5940,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "성북구, 어린이집·약사회 '나눔'으로 아동 성장 응원",
-      "desc": "성북구, 어린이집·약사회 '나눔'으로 아동 성장 응원 피디언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nZlhRcmxHMXJTS2ZPNHloQy1iOW55TjE1cTNkRzZXN3VaaGhfdU5tNXFPdWM4NmRWWl9uZ2hubXlzWmFRVkV0X0RidHNBOHgyN2JYc1JqelBFZmZk?oc=5",
+      "title": "상비약 판매 규제 완화 추진에 전남도약 \"국민건강 위협\" 성명",
+      "desc": "상비약 판매 규제 완화 추진에 전남도약 \"국민건강 위협\" 성명 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvODlPZWRvQlQ1X21JaElNSm05RUJNOXpnZE94OGhJLXNkM3ZZajhRUXRFZFI1UWxxOGpwWlE5VHd1TGpZMVRYTTVLamNHcV9WOXJmVUhXSmVpb3BsUHFoRWU2c1pEWEVjTXJrcA?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -5983,17 +5964,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "병원약사회, 병원약사 개인투약이력 응급조회 권한 확대 이끌어",
-      "desc": "병원약사회, 병원약사 개인투약이력 응급조회 권한 확대 이끌어 병원신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdUdUbnI0eEd3OWxLV0tXQlFEZEt2QTNTOWVSakJaYlZjZ0FFZkF4MjZtaEozMlQ4RllhZ0xibXZDbElOM1FyWlFTdWNCWENOVDhkemljQ2s1eXhWMTRTWFFEY1YxWUtlWHc?oc=5",
+      "title": "성북구, 어린이집·약사회 '나눔'으로 아동 성장 응원",
+      "desc": "성북구, 어린이집·약사회 '나눔'으로 아동 성장 응원 피디언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nZlhRcmxHMXJTS2ZPNHloQy1iOW55TjE1cTNkRzZXN3VaaGhfdU5tNXFPdWM4NmRWWl9uZ2hubXlzWmFRVkV0X0RidHNBOHgyN2JYc1JqelBFZmZk?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\"",
-      "desc": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\" 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44TmlqcVphTVlHaVFEUWtrcFg4QUdiOFdBbzYzeDdRS0hFcnhGcTNGdGNsUEJtYk5BTDc2V0Y1NzdQRG1JN2lrZkhBZl9pTkJYNVcwYjgya2YzVmI3aDY2Qlg0YWM5WnpORzZ5Zg?oc=5",
+      "title": "병원약사회, 병원약사 개인투약이력 응급조회 권한 확대 이끌어",
+      "desc": "병원약사회, 병원약사 개인투약이력 응급조회 권한 확대 이끌어 병원신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdUdUbnI0eEd3OWxLV0tXQlFEZEt2QTNTOWVSakJaYlZjZ0FFZkF4MjZtaEozMlQ4RllhZ0xibXZDbElOM1FyWlFTdWNCWENOVDhkemljQ2s1eXhWMTRTWFFEY1YxWUtlWHc?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -6015,17 +5996,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "서울시약, 상반기 자체감사 실시…한약사 대응·회무 개선 주문",
-      "desc": "서울시약, 상반기 자체감사 실시…한약사 대응·회무 개선 주문 약업닷컴",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem5odWYySzVaandDWUMwX2ltM0hXa1lEdUxXZFZfaktidUZIOVo3Yl94b2I1VkQwOFRKNWFsYUxva24xd1lmTnBrTThtQkZLZzFaN3N2OGM5OXdRMC02VnNEc0pxMmNtdTNLSlFEN3FhbUo3Y0c0TDl0aWR6LTc5T2FQMjVHZE16Q2c1ZWdrWnltc0N5aDhDZnR6bmhvZw?oc=5",
+      "title": "대한병원약사회, 개인투약이력 응급조회 권한 확대 건의 관철 外",
+      "desc": "대한병원약사회, 개인투약이력 응급조회 권한 확대 건의 관철 外 의약뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QaUptNE4wbXdoZnA4V3hGRzY2OUw1OGlfdUNwLW9SSUJIQlNtWGwzX2g1ODFjMnZ3X2hpbEtmRzRiZ0gwLXpmTGVpRkcwMjA1bFM2YlVVVFA3OUFZSDRIMERNZ0pzMnMx?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "대한병원약사회, 개인투약이력 응급조회 권한 확대 건의 관철 外",
-      "desc": "대한병원약사회, 개인투약이력 응급조회 권한 확대 건의 관철 外 의약뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QaUptNE4wbXdoZnA4V3hGRzY2OUw1OGlfdUNwLW9SSUJIQlNtWGwzX2g1ODFjMnZ3X2hpbEtmRzRiZ0gwLXpmTGVpRkcwMjA1bFM2YlVVVFA3OUFZSDRIMERNZ0pzMnMx?oc=5",
+      "title": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\"",
+      "desc": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\" 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44TmlqcVphTVlHaVFEUWtrcFg4QUdiOFdBbzYzeDdRS0hFcnhGcTNGdGNsUEJtYk5BTDc2V0Y1NzdQRG1JN2lrZkhBZl9pTkJYNVcwYjgya2YzVmI3aDY2Qlg0YWM5WnpORzZ5Zg?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -6039,6 +6020,14 @@
       ],
       "status": "candidate",
       "reason": "metadata_unavailable"
+    },
+    {
+      "title": "서울시약, 상반기 자체감사 실시…한약사 대응·회무 개선 주문",
+      "desc": "서울시약, 상반기 자체감사 실시…한약사 대응·회무 개선 주문 약업닷컴",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem5odWYySzVaandDWUMwX2ltM0hXa1lEdUxXZFZfaktidUZIOVo3Yl94b2I1VkQwOFRKNWFsYUxva24xd1lmTnBrTThtQkZLZzFaN3N2OGM5OXdRMC02VnNEc0pxMmNtdTNLSlFEN3FhbUo3Y0c0TDl0aWR6LTc5T2FQMjVHZE16Q2c1ZWdrWnltc0N5aDhDZnR6bmhvZw?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
     },
     {
       "title": "서울시약사회, 통합돌봄 조례 ‘약물관리’ 명문화 지지 外",
@@ -6116,14 +6105,6 @@
       "title": "병원약사도 개인투약이력 응급조회 가능…환자안전 관리 강화",
       "desc": "병원약사도 개인투약이력 응급조회 가능…환자안전 관리 강화 후생신보",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE91R0JpenVtTkxBRWNVd3g0dk4xSmVaaHlUcldtOTZyYWVwUjZjTzFxcERlRERoVVc3ZVl3YV80MmN0R0g1?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "\"올해보다는 나아지길\"…조제수가 인상에 약국가 기대",
-      "desc": "\"올해보다는 나아지길\"…조제수가 인상에 약국가 기대 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Q3FadVkxcWsyT3U0cUVlUXEydE1tMlF3UGNBZG02TldGaWw4bnZJUnZ2eWctRFVuU2lfY0hqemtxSVpNeEZYaVZ3bGMwV0xPS0h2OHEzOHhnU3BmQUdaNXNBTFRsczFnN0hsag?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -6797,9 +6778,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "K-뷰티 훈풍에 뉴베인·노스카나·리쥬비넥스 매출은 벌써 봄바람",
-      "desc": "이정아 용산우리약국 약국장(서울 용산구약사회 학술위원장)은 \"최근 방한 외국인 관광객은 물론, 해외에 거주하다 한국을 찾는 교민과 유학생까지 늘면서 약국을 찾는 수요층이 눈에 띄게 넓어졌다\"며...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309128",
+      "title": "약국까지 번진 'AI 비서' 전화...약사회 \"전문 상담은 환자가 직접해야...",
+      "desc": "대한약사회가 대응 지침 마련에 나섰다. 환자의 위임 여부를 확인할 장치가 없는 데다 정보 왜곡과 조제·투약 업무 차질 우려가 심각해지는 까닭이다. 대한약사회 이윤표 홍보이사는 지난 21일 전문언론 출입기자단...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309140",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -6813,17 +6794,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "약국까지 번진 'AI 비서' 전화...약사회 \"전문 상담은 환자가 직접해야...",
-      "desc": "대한약사회가 대응 지침 마련에 나섰다. 환자의 위임 여부를 확인할 장치가 없는 데다 정보 왜곡과 조제·투약 업무 차질 우려가 심각해지는 까닭이다. 대한약사회 이윤표 홍보이사는 지난 21일 전문언론 출입기자단...",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309140",
+      "title": "AI 비서 전화에 약국도 몸살…약사회, 응대 기준 권고",
+      "desc": "이에 대한약사회가 AI 비서에 제공할 수 있는 정보의 범위와 상담 제한 등에 관한 응대 기준을 제시했다. 이윤표 대한약사회 홍보·정보통신이사는 21일 대한약사회 출입기자단 정례 브리핑에서 최근 AI 비서 전화 문의에...",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=424742",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "AI 비서 전화에 약국도 몸살…약사회, 응대 기준 권고",
-      "desc": "이에 대한약사회가 AI 비서에 제공할 수 있는 정보의 범위와 상담 제한 등에 관한 응대 기준을 제시했다. 이윤표 대한약사회 홍보·정보통신이사는 21일 대한약사회 출입기자단 정례 브리핑에서 최근 AI 비서 전화 문의에...",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=424742",
+      "title": "K-뷰티 훈풍에 뉴베인·노스카나·리쥬비넥스 매출은 벌써 봄바람",
+      "desc": "이정아 용산우리약국 약국장(서울 용산구약사회 학술위원장)은 \"최근 방한 외국인 관광객은 물론, 해외에 거주하다 한국을 찾는 교민과 유학생까지 늘면서 약국을 찾는 수요층이 눈에 띄게 넓어졌다\"며...",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309128",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -7181,14 +7162,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "정은경, 지역 정신건강 현장 점검…\"공백 없는 공적 대응\"",
-      "desc": "경찰과 정신건강전문요원이 함께 활동하는 합동대응팀은 2030년까지 18개소로 확대한다. 내년에는 위기개입팀의 근무 환경을 개선하고 인력 확충을 위한 예산을 확보한다. 정신건강복지센터 인력도 280명 더 늘려 현장...",
-      "url": "https://www.newsis.com/view/NISX20261222_0003920039",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "정신응급 환자 공공이송단 내년 도입…가족·경찰 이송부담 완화",
       "desc": "복지장관, 안산시 정신건강복지센터 방문…정신건강 관리강화 논의 정신응급 환자 이송에 경찰·소방·정신건강전문요원이 함께 참여하는 공공이송단이 내년 하반기 시범사업으로 도입된다. 내년 1월...",
       "url": "https://www.yna.co.kr/view/AKR20261222155100530?input=1195m",
@@ -7208,6 +7181,14 @@
       "title": "정은경 장관, 정신응급 이송부터 퇴원 후 연계까지 현장 애로 청취",
       "desc": "경찰과 정신건강전문요원이 함께 출동하는 합동대응팀은 2030년까지 18개소로 확대한다. 2027년에는 위기개입팀의 근무환경 개선과 인력 확충을 위한 예산을 확보하고 정신건강복지센터 인력도 280명 증원할 계획이다....",
       "url": "https://www.etoday.co.kr/news/view/2664297",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "정은경, 지역 정신건강 현장 점검…\"공백 없는 공적 대응\"",
+      "desc": "경찰과 정신건강전문요원이 함께 활동하는 합동대응팀은 2030년까지 18개소로 확대한다. 내년에는 위기개입팀의 근무 환경을 개선하고 인력 확충을 위한 예산을 확보한다. 정신건강복지센터 인력도 280명 더 늘려 현장...",
+      "url": "https://www.newsis.com/view/NISX20261222_0003920039",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -8607,6 +8588,14 @@
       "reason": "metadata_unavailable"
     },
     {
+      "title": "\"올해보다는 나아지길\"…조제수가 인상에 약국가 기대",
+      "desc": "\"올해보다는 나아지길\"…조제수가 인상에 약국가 기대 약사공론",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Q3FadVkxcWsyT3U0cUVlUXEydE1tMlF3UGNBZG02TldGaWw4bnZJUnZ2eWctRFVuU2lfY0hqemtxSVpNeEZYaVZ3bGMwV0xPS0h2OHEzOHhnU3BmQUdaNXNBTFRsczFnN0hsag?oc=5",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
       "title": "약국까지 번진 'AI 비서' 전화...약사회 \"전문 상담은 환자가 직접해야\"",
       "desc": "약국까지 번진 'AI 비서' 전화...약사회 \"전문 상담은 환자가 직접해야\" 팜뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZWHlobUJkZUtNNXFqd0xCYkdNRjVfZ3o3c2hQT3doUjlHRjl3MTl0cGtRUm04ZVhybjdDZkdyV3d2Q0xmMDZ0UVJPcTNOVUFabkZlYUJ1aXJ5ZVFscm9YX3BXVjNuanVNRkt1VQ?oc=5",
@@ -9055,9 +9044,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "한국릴리, 해외 마운자로 반입 안전관리 우려…약사회와 협력 모색",
-      "desc": "한국릴리가 해외에서 반입되는 마운자로(성분명 터제파타이드)의 부적절한 사용과 오남용에 따른 환자 안전 문제에 우려를 나타내며 대한약사회와 안전관리 체계 마련을 위한 협력 의사를 밝혔다. 해외에서 구매한...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551608",
+      "title": "[2026년 10대뉴스⑧] 국내 약업계 뒤흔든 중동전쟁과 美 의약품 관세",
+      "desc": "실제 대한약사회가 4월 2~3일 약국을 운영하는 임원과 지부장을 대상으로 실시한 긴급 설문조사에서는 응답자의 73.5%가 조제용 소모품 주문에 어려움을 겪고 있다고 답했다. 전남 목포의 한 요양병원에서는 약포지를...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551603",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -9071,9 +9060,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "[2026년 10대뉴스⑧] 국내 약업계 뒤흔든 중동전쟁과 美 의약품 관세",
-      "desc": "실제 대한약사회가 4월 2~3일 약국을 운영하는 임원과 지부장을 대상으로 실시한 긴급 설문조사에서는 응답자의 73.5%가 조제용 소모품 주문에 어려움을 겪고 있다고 답했다. 전남 목포의 한 요양병원에서는 약포지를...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551603",
+      "title": "한국릴리, 해외 마운자로 반입 안전관리 우려…약사회와 협력 모색",
+      "desc": "한국릴리가 해외에서 반입되는 마운자로(성분명 터제파타이드)의 부적절한 사용과 오남용에 따른 환자 안전 문제에 우려를 나타내며 대한약사회와 안전관리 체계 마련을 위한 협력 의사를 밝혔다. 해외에서 구매한...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551608",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -9359,9 +9348,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "소포장 공급 의무 완화받으려면…약국 요청 대응 '먼저'",
-      "desc": "차등적용 대상 품목과 공급비율은 대한약사회와 한국제약바이오협회 등 의약계 관련 단체와 건강보험심사평가원, 식약처가 참여하는 의약품 소량포장단위 공급위원회에서 결정하며, 차등적용은 연 단위로 이뤄진다....",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551469",
+      "title": "약사회 \"건보공단 특사경 도입 법안, 조속한 본회의 통과 촉구\"",
+      "desc": "대한약사회가 국민건강보험공단에 불법 개설 요양기관 수사를 위한 특별사법경찰권을 부여하는 법률 개정안의 국회 법제사법위원회 통과를 환영하며 조속한 본회의 통과를 촉구했다. 대한약사회는 16일 '건보공단...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551474",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -9375,9 +9364,9 @@
       "reason": "title_rules"
     },
     {
-      "title": "약사회 \"건보공단 특사경 도입 법안, 조속한 본회의 통과 촉구\"",
-      "desc": "대한약사회가 국민건강보험공단에 불법 개설 요양기관 수사를 위한 특별사법경찰권을 부여하는 법률 개정안의 국회 법제사법위원회 통과를 환영하며 조속한 본회의 통과를 촉구했다. 대한약사회는 16일 '건보공단...",
-      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551474",
+      "title": "소포장 공급 의무 완화받으려면…약국 요청 대응 '먼저'",
+      "desc": "차등적용 대상 품목과 공급비율은 대한약사회와 한국제약바이오협회 등 의약계 관련 단체와 건강보험심사평가원, 식약처가 참여하는 의약품 소량포장단위 공급위원회에서 결정하며, 차등적용은 연 단위로 이뤄진다....",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551469",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10031,6 +10020,22 @@
       "reason": "title_rules"
     },
     {
+      "title": "[2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성...",
+      "desc": "올해 3분기 기아의 글로벌 전동화 차량(xEV) 현지판매는 약 30만대로 전년 동기보다 47% 증가했다. 전체... PBV는 물류와 배송, 여객 운송 등 고객의 사용 목적에 맞춰 차량의 구조와 기능을 구성할 수 있다는 점이...",
+      "url": "https://www.asiatime.co.kr/article/20261224500379",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베...",
+      "desc": "SK하이닉스가 내년 인공지능(AI)·반도체 펀드에 100억달러(약 13조4천억원)를 출자하며 중장기 산업 발전에... 특히 사회적기업 제품을 우선 구매하고 키트 구성과 배송에도 사회적기업이 참여할 수 있도록 해 판로...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83014",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
       "title": "[GAM] 달러 제너럴 ② 매장 운영 회복 속 CEO 교체·FTC 소송 부담 완화",
       "desc": "배송 사업은 기존점 매출 증가율을 약 0.4%포인트 끌어올렸으며, 배송 매출의 약 75%는 기존 매출을 잠식하지 않은 신규 매출로 추산됐다. 인스타카트가 합류하면서 하나 이상의 플랫폼으로 배송할 수 있는 매장은 약...",
       "url": "https://www.newspim.com/news/view/20261225000003",
@@ -10039,17 +10044,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "게임보이에 음악 카트리지를 꽂았더니 리듬 게임까지! '애니웨이' 펀딩...",
-      "desc": "펀딩 목표 금액은 200만 엔으로, 30일간 후원을 모집한 뒤 2027년 3월 중순부터 제품을 배송할 예정이다.... 나누는 크라우드 펀딩 개시에 맞춰 약 2분 분량의 실제 기기 시연 영상도 공개했다. 게임보이 컬러에...",
-      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229571",
+      "title": "앱 깔고 본인 확인하면 처방까지…안전성은 ‘우려’",
+      "desc": "약은 방문 수령이 원칙이지만, 섬·벽지 거주자나 장기 요양 수급자, 등록장애인 등은 배송도 가능합니다. [선재원/비대면 진료 중개 업체 대표 : \"환자분들 대부분이 초진이다 보니까 '왜 오늘부터는 7일밖에 (처방이) 안...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748021&ref=A",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "앱 깔고 본인 확인하면 처방까지…안전성은 ‘우려’",
-      "desc": "약은 방문 수령이 원칙이지만, 섬·벽지 거주자나 장기 요양 수급자, 등록장애인 등은 배송도 가능합니다. [선재원/비대면 진료 중개 업체 대표 : \"환자분들 대부분이 초진이다 보니까 '왜 오늘부터는 7일밖에 (처방이) 안...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748021&ref=A",
+      "title": "게임보이에 음악 카트리지를 꽂았더니 리듬 게임까지! '애니웨이' 펀딩...",
+      "desc": "펀딩 목표 금액은 200만 엔으로, 30일간 후원을 모집한 뒤 2027년 3월 중순부터 제품을 배송할 예정이다.... 나누는 크라우드 펀딩 개시에 맞춰 약 2분 분량의 실제 기기 시연 영상도 공개했다. 게임보이 컬러에...",
+      "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229571",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10233,17 +10238,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "[베어로보틱스 리스크] LG전자 로봇사업 인수 2년차… 美 상표 잠정 거절...",
-      "desc": "구광모 회장이 이끄는 LG그룹의 LG전자는 2024년 3월 베어로보틱스에 6000만달러를 투자해 지분 약 21%를... 미국 본사는 2021년 7월 하정우 최고경영자(CEO)를 발명자로 올려 로봇 배송 지원 기술을 출원했다. 2023년 8월...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088389",
+      "title": "기부 넘어 자립 지원까지... 화장품 업계, 연말 따뜻한 동행",
+      "desc": "기관에 약 2억2,000만원 상당의 자사 화장품을 기부했다고 밝혔다. 기부 물품은 대표 제품인 '화이트 트러플... 및 배송을 담당했다. 국가와 사회를 위해 각자의 자리에서 헌신하는 이들을 위한 화장품 업계의 지속적인...",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=205235",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "기부 넘어 자립 지원까지... 화장품 업계, 연말 따뜻한 동행",
-      "desc": "기관에 약 2억2,000만원 상당의 자사 화장품을 기부했다고 밝혔다. 기부 물품은 대표 제품인 '화이트 트러플... 및 배송을 담당했다. 국가와 사회를 위해 각자의 자리에서 헌신하는 이들을 위한 화장품 업계의 지속적인...",
-      "url": "https://www.meconomynews.com/news/articleView.html?idxno=205235",
+      "title": "[베어로보틱스 리스크] LG전자 로봇사업 인수 2년차… 美 상표 잠정 거절...",
+      "desc": "구광모 회장이 이끄는 LG그룹의 LG전자는 2024년 3월 베어로보틱스에 6000만달러를 투자해 지분 약 21%를... 미국 본사는 2021년 7월 하정우 최고경영자(CEO)를 발명자로 올려 로봇 배송 지원 기술을 출원했다. 2023년 8월...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088389",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10289,17 +10294,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "깜깜이 단가에 부당해고 재위탁 의혹 제기…쿠팡CLS 협력사 운영 뒷말 ...",
-      "desc": "초창기 기사들의 약 70%가 지금도 우리 회사에서 일하고 있다”고 말했다. #주야간 물량 분쟁에 지방 배송사업 재위탁 의혹도 지방 배송망에서는 개별 협력사의 운영 방식뿐 아니라 원청인 쿠팡CLS의 배송물량 관리 방식도...",
-      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514255",
+      "title": "이커머스 배송 경쟁 격화···물류 투자·제휴로 빠른배송 강화",
+      "desc": "물류 전문 자회사 '네이버로직스' 설립을 공식화하고 2030년까지 약 1조원을 물류 인프라에 투입하겠다는 계획을 내놨다. 내년부터는 'N배송'의 새벽배송 주문 마감 시간을 자정까지, 오늘배송은 낮 12시까지 연장한다....",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646790",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "이커머스 배송 경쟁 격화···물류 투자·제휴로 빠른배송 강화",
-      "desc": "물류 전문 자회사 '네이버로직스' 설립을 공식화하고 2030년까지 약 1조원을 물류 인프라에 투입하겠다는 계획을 내놨다. 내년부터는 'N배송'의 새벽배송 주문 마감 시간을 자정까지, 오늘배송은 낮 12시까지 연장한다....",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646790",
+      "title": "깜깜이 단가에 부당해고 재위탁 의혹 제기…쿠팡CLS 협력사 운영 뒷말 ...",
+      "desc": "초창기 기사들의 약 70%가 지금도 우리 회사에서 일하고 있다”고 말했다. #주야간 물량 분쟁에 지방 배송사업 재위탁 의혹도 지방 배송망에서는 개별 협력사의 운영 방식뿐 아니라 원청인 쿠팡CLS의 배송물량 관리 방식도...",
+      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514255",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10337,17 +10342,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "KB국민카드, 한부모가정에 생활필수품 상생키트 지원...'한부모' 포스팅...",
-      "desc": "특히 사회적기업 제품을 우선 구매하고 키트 구성과 배송에도 사회적기업이 참여하도록 해 판로 확대에... 글이 약 88%를 차지했다. 언론 보도나 공식 홍보보다 소비자들의 자발적인 이야기가 대부분이었다는 뜻이다....",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612241555258405d0a8833aad_23",
+      "title": "AI 시대에도 현장 찾는 사업자들···카페24, 창업부터 성장까지 지원",
+      "desc": "AI 마케팅을 주제로 한 행사에서는 설문 응답자의 약 86%가 'AI 마케팅을 준비하는 데 도움이 됐다'고 답했다.... 상품과 매장을 갖추고 있더라도 온라인 주문과 결제, 배송 등 기존과 다른 판매 환경에 대한 준비가...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163524",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "AI 시대에도 현장 찾는 사업자들···카페24, 창업부터 성장까지 지원",
-      "desc": "AI 마케팅을 주제로 한 행사에서는 설문 응답자의 약 86%가 'AI 마케팅을 준비하는 데 도움이 됐다'고 답했다.... 상품과 매장을 갖추고 있더라도 온라인 주문과 결제, 배송 등 기존과 다른 판매 환경에 대한 준비가...",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163524",
+      "title": "KB국민카드, 한부모가정에 생활필수품 상생키트 지원...'한부모' 포스팅...",
+      "desc": "특히 사회적기업 제품을 우선 구매하고 키트 구성과 배송에도 사회적기업이 참여하도록 해 판로 확대에... 글이 약 88%를 차지했다. 언론 보도나 공식 홍보보다 소비자들의 자발적인 이야기가 대부분이었다는 뜻이다....",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612241555258405d0a8833aad_23",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10657,22 +10662,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "필통유학 현지지사 서비스 '스쿨투어', 12월 세부 어학원 캠퍼스 6곳 방...",
-      "desc": "투어 운영을 담당하는 필통유학 세부 지사는 막탄 세부국제공항에서 약 2km 떨어진 곳에 자리 잡고 있다.... 12월 기준 생활용품과 식품 등 298개 상품을 판매하고 있으며 세부 지역 어학원 앞까지 무료 배송 서비스를...",
-      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076129",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "양산시, 시정소식지 '양산시보' 내년부터 온라인 전환 발행",
-      "desc": "시 관계자는 \"종이신문 제작과 배송에 드는 비용을 없애 연간 약 4억원의 예산을 절감할 수 있을 것\"이라며 \"시민들이 언제 어디서나 시정 소식을 쉽게 접할 수 있어 정보 접근성이 향상될 것으로 기대한다\"고 말했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261224070000052?input=1195m",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
       "title": "엔카 비대면 중고차 구매 비중 보니…하이브리드·전기차, 디젤 추월",
       "desc": "엔카믿고 배송 서비스를 통해 구매가 확정된 차량의 연료별 비중은 가솔린 61.86%, 디젤 14.02... 경매 시작부터 거래 완료까지 걸린 시간은 약 16분이었다. 최고가 거래 차량은 3억2300만원에 판매된 2018년식...",
       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891853",
@@ -10777,17 +10766,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "롯데글로벌로지스, 장난감에 새 생명… 자원순환·나눔 실천",
-      "desc": "수거한 장난감은 약 1100박스로 올해 상반기보다 11% 증가했다. 기부 물품은 롯데택배를 통해 전국 각지에서 무상으로 수거한 뒤 코끼리공장으로 배송해 수리와 소독 과정을 거쳤다. 지난 23일에는 롯데글로벌로지스와...",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734055",
+      "title": "G마켓, 성탄절·신정에도 '스타배송'…배송 경쟁력 강화 잰걸음",
+      "desc": "지난 5월 진행한 상반기 최대 쇼핑 행사 '빅스마일데이'에서는 주요 특가상품 1000여개 가운데 약 300개를 스타배송 상품으로 구성하며 가격 할인과 배송 혜택을 연계했다. 최근에는 판매자 물류 지원 영역까지 사업 범위를...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196883",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "G마켓, 성탄절·신정에도 '스타배송'…배송 경쟁력 강화 잰걸음",
-      "desc": "지난 5월 진행한 상반기 최대 쇼핑 행사 '빅스마일데이'에서는 주요 특가상품 1000여개 가운데 약 300개를 스타배송 상품으로 구성하며 가격 할인과 배송 혜택을 연계했다. 최근에는 판매자 물류 지원 영역까지 사업 범위를...",
-      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196883",
+      "title": "롯데글로벌로지스, 장난감에 새 생명… 자원순환·나눔 실천",
+      "desc": "수거한 장난감은 약 1100박스로 올해 상반기보다 11% 증가했다. 기부 물품은 롯데택배를 통해 전국 각지에서 무상으로 수거한 뒤 코끼리공장으로 배송해 수리와 소독 과정을 거쳤다. 지난 23일에는 롯데글로벌로지스와...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734055",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -10825,17 +10814,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "롯데글로벌로지스, '플라스틱 장난감 선순환' 캠페인 성료",
-      "desc": "모인 장난감은 약 1천100박스로 지난 상반기보다 11% 늘었다. 아이들이 기부한 장난감은 롯데택배를 통해 전국 각지에서 무상으로 수거된 뒤 코끼리공장으로 배송되어 새 단장을 마쳤다. 롯데글로벌로지스 관계자는...",
-      "url": "http://www.efnews.co.kr/news/articleView.html?idxno=135045",
+      "title": "미생물 음식물처리기 뭘 보고 고를까...코웨이, '4대 기준' 제시",
+      "desc": "음식물이 많이 나오는 가정이라면 하루 최대 약 1.5kg까지 투입할 수 있는 '맥스·맥스 프로'를 선택할 수... 자가 관리는 탈취 필터와 관리 키트를 정기 배송받아 직접 관리하는 방식이다. 렌탈 기간 중 미생물이 사멸할 경우...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=277572",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "미생물 음식물처리기 뭘 보고 고를까...코웨이, '4대 기준' 제시",
-      "desc": "음식물이 많이 나오는 가정이라면 하루 최대 약 1.5kg까지 투입할 수 있는 '맥스·맥스 프로'를 선택할 수... 자가 관리는 탈취 필터와 관리 키트를 정기 배송받아 직접 관리하는 방식이다. 렌탈 기간 중 미생물이 사멸할 경우...",
-      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=277572",
+      "title": "롯데글로벌로지스, '플라스틱 장난감 선순환' 캠페인 성료",
+      "desc": "모인 장난감은 약 1천100박스로 지난 상반기보다 11% 늘었다. 아이들이 기부한 장난감은 롯데택배를 통해 전국 각지에서 무상으로 수거된 뒤 코끼리공장으로 배송되어 새 단장을 마쳤다. 롯데글로벌로지스 관계자는...",
+      "url": "http://www.efnews.co.kr/news/articleView.html?idxno=135045",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -11049,17 +11038,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "롯데글로벌로지스, 장난감 1100박스 수거…자원순환·나눔 실천",
-      "desc": "기부 물량은 약 1100박스로 올해 상반기보다 11% 증가했다. 롯데글로벌로지스는 롯데택배를 통해 장난감을 무상 수거하고 코끼리공장으로 배송했다. 지난 23일에는 롯데글로벌로지스와 진흥원 임직원들이 경기도 하남시...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098953",
+      "title": "영재발굴단 종영, 미래 과학자들의 도전",
+      "desc": "드론 배송 등 일상에 적용된 첨단 기술을 직접 경험했다. 유서진은 자동차 배터리의 구조와 안전성에 관심을... 영생하는 약 개발 등을 주제로 토론했다. 아이들은 AI가 잘못된 정보를 비판 없이 학습하거나 인간이 AI에...",
+      "url": "https://www.bntnews.co.kr/article/view/bnt202612240103",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "영재발굴단 종영, 미래 과학자들의 도전",
-      "desc": "드론 배송 등 일상에 적용된 첨단 기술을 직접 경험했다. 유서진은 자동차 배터리의 구조와 안전성에 관심을... 영생하는 약 개발 등을 주제로 토론했다. 아이들은 AI가 잘못된 정보를 비판 없이 학습하거나 인간이 AI에...",
-      "url": "https://www.bntnews.co.kr/article/view/bnt202612240103",
+      "title": "롯데글로벌로지스, 장난감 1100박스 수거…자원순환·나눔 실천",
+      "desc": "기부 물량은 약 1100박스로 올해 상반기보다 11% 증가했다. 롯데글로벌로지스는 롯데택배를 통해 장난감을 무상 수거하고 코끼리공장으로 배송했다. 지난 23일에는 롯데글로벌로지스와 진흥원 임직원들이 경기도 하남시...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098953",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -11177,17 +11166,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "[Who Is ?] 이선영 CJENM 커머스부문 대표이사",
-      "desc": "2026년 연간으로는 크리에이터 커머스 취급고가 2025년의 약 3.3배, 협업 크리에이터 수는 약 23배로 늘... △빠른 배송 경쟁력 강화 CJ온스타일은 2025년부터 계열사 CJ대한통운과 손잡고 주말배송을 도입했다....",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454752",
+      "title": "[AI 비서 전쟁] 고객 잡아도 거래는 장담 못해…네카오 흔드는 AI 비서",
+      "desc": "인공지능(AI) 비서가 상품 가격부터 할인쿠폰, 배송비, 포인트 적립 혜택까지 비교해 구매처를 선정하면... 같은 기간 앤트로픽의 클로드 역시 약 14만명에서 210만명으로 이용자가 15배 수준으로 늘었다. 글로벌 빅테크는...",
+      "url": "https://dealsite.co.kr/articles/174956",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "[AI 비서 전쟁] 고객 잡아도 거래는 장담 못해…네카오 흔드는 AI 비서",
-      "desc": "인공지능(AI) 비서가 상품 가격부터 할인쿠폰, 배송비, 포인트 적립 혜택까지 비교해 구매처를 선정하면... 같은 기간 앤트로픽의 클로드 역시 약 14만명에서 210만명으로 이용자가 15배 수준으로 늘었다. 글로벌 빅테크는...",
-      "url": "https://dealsite.co.kr/articles/174956",
+      "title": "[Who Is ?] 이선영 CJENM 커머스부문 대표이사",
+      "desc": "2026년 연간으로는 크리에이터 커머스 취급고가 2025년의 약 3.3배, 협업 크리에이터 수는 약 23배로 늘... △빠른 배송 경쟁력 강화 CJ온스타일은 2025년부터 계열사 CJ대한통운과 손잡고 주말배송을 도입했다....",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454752",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -11241,17 +11230,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "'취임 100일' 김도영 제주개발공사 사장 \"삼다수 성장 동력 확보...무라...",
-      "desc": "가정배송 앱을 고도화해 온라인 유통 경쟁력 강화에 나선다. 소비자들이 구매와 음용의 간편함 때문에... 특히 중국 병입수 시장은 2024년 약 328억 달러(약 43조 원) 규모로 추산되는 대형 시장이다. 최근 수원지와 품질을...",
-      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771160",
+      "title": "[2027 포털 전망] 'AI 수익화' 시험대…네이버·카카오, 에이전트 본게임",
+      "desc": "이와 함께 커머스 부문에서는 물류 전문 자회사를 설립하고 2030년까지 약 1조원을 투자해 배송 인프라 통제력을 강화하며 쿠팡과의 진검승부를 예고했다. ◇ 카카오, '카카오AI·카카오X' 인적분할로 본업 체질 개선...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308465",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "[2027 포털 전망] 'AI 수익화' 시험대…네이버·카카오, 에이전트 본게임",
-      "desc": "이와 함께 커머스 부문에서는 물류 전문 자회사를 설립하고 2030년까지 약 1조원을 투자해 배송 인프라 통제력을 강화하며 쿠팡과의 진검승부를 예고했다. ◇ 카카오, '카카오AI·카카오X' 인적분할로 본업 체질 개선...",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308465",
+      "title": "'취임 100일' 김도영 제주개발공사 사장 \"삼다수 성장 동력 확보...무라...",
+      "desc": "가정배송 앱을 고도화해 온라인 유통 경쟁력 강화에 나선다. 소비자들이 구매와 음용의 간편함 때문에... 특히 중국 병입수 시장은 2024년 약 328억 달러(약 43조 원) 규모로 추산되는 대형 시장이다. 최근 수원지와 품질을...",
+      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771160",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -11276,22 +11265,6 @@
       "title": "꿈이 아닌 로켓 배송",
       "desc": "해당 발사탑은 약 22시간 전에 스타십의 1단 추진체도 붙잡은 상태였다. 한 번의 비행에서 궤도 발사체의 두... 전날 발사된 스타십의 1단 추진체 ‘슈퍼헤비’는 약 6분 30초 만에 회수됐으며, 2단 우주선은 차세대...",
       "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/24/20261224029003?wlog_tag3=naver",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "“디지털-상생으로 골목슈퍼 지킨다”",
-      "desc": "1975년 출범해 반세기를 맞은 조합은 배송 차량 1000여 대를 통해 연간 약 3조 원 규모의 공산품과 주류를 공급하는 중소 유통의 핵심 허브다. 조합은 개별 점포가 독자적으로 대응하기 어려운 디지털 전환을 지원하기 위해...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261223/135250095/2",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "연말 현관 택배 노린다…",
-      "desc": "무료…서명 배송과 뒷문 지정도 캐나다포스트의 플렉스딜리버리(FlexDelivery)에 가입하면 집 대신 원하는 우체국으로 택배를 받을 수 있으며 비용은 들지 않는다. 신분증의 이름과 주소로 온라인 가입하고 전국 약 5,900개...",
-      "url": "https://www.koreadaily.com/article/20261223074018080",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -11594,16 +11567,16 @@
     },
     {
       "title": "천안시, 충남도 통합돌봄 우수사례 대상 등 7건 수상",
-      "desc": "정신건강복지센터 부설 자살예방센터와 단국대 산학협력단이 각각 우수상을 받았다. 민간인 부문에서는 김연주 해맑은한의원 한의사, 나혜진·박지원 단국대 산학협력단 치위생사, 사지현 충청남도 천안의료원 간호사 등...",
-      "url": "https://www.newstnt.com/news/articleView.html?idxno=734916",
+      "desc": "정신건강복지센터 부설 자살예방센터와 단국대 산학협력단이 각각 우수상을 수상했다. 민간인 부문에서는 김연주 해맑은한의원 한의사, 나혜진·박지원 단국대 산학협력단 치위생사, 사지현 충청남도 천안의료원 간호사가...",
+      "url": "http://www.gocj.net/news/articleView.html?idxno=155584",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
       "title": "천안시, 충남도 통합돌봄 우수사례 대상 등 7건 수상",
-      "desc": "정신건강복지센터 부설 자살예방센터와 단국대 산학협력단이 각각 우수상을 수상했다. 민간인 부문에서는 김연주 해맑은한의원 한의사, 나혜진·박지원 단국대 산학협력단 치위생사, 사지현 충청남도 천안의료원 간호사가...",
-      "url": "http://www.gocj.net/news/articleView.html?idxno=155584",
+      "desc": "정신건강복지센터 부설 자살예방센터와 단국대 산학협력단이 각각 우수상을 받았다. 민간인 부문에서는 김연주 해맑은한의원 한의사, 나혜진·박지원 단국대 산학협력단 치위생사, 사지현 충청남도 천안의료원 간호사 등...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=734916",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -12649,120 +12622,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "비대면진료 대상 여부·건강정보 전산 확인…건보공단 지원 서비스 개시",
-      "desc": "비대면진료 대상 여부·건강정보 전산 확인…건보공단 지원 서비스 개시 뉴스더보이스헬스케어",
-      "url": "https://www.newsthevoice.com/news/articleView.html?idxno=48544",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "비대면 진료 24일 정식 시행…재진 중심·약국 방문 수령 원칙",
-      "desc": "비대면 진료 24일 정식 시행…재진 중심·약국 방문 수령 원칙 약업닷컴",
-      "url": "http://m.yakup.com/news/index.html?mode=view&nid=337060",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "건보공단, 비대면진료 지원 서비스 개시…대상자·건강정보 조회",
-      "desc": "건보공단, 비대면진료 지원 서비스 개시…대상자·건강정보 조회 메디포뉴스",
-      "url": "https://www.medifonews.com/news/article.html?no=221297",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "공단, 비대면 대상자 확인부터 건강정보 조회까지 지원 서비스 가동",
-      "desc": "공단, 비대면 대상자 확인부터 건강정보 조회까지 지원 서비스 가동 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RcFQ3NnBwcHNMZXZwUWZDQTdMY0hlMUZRTmprZ1JYTGJaMzk0ZFhkTTBuQ25ZalJ5YXllY3pxeGthMU5KMk9iZkRYN2d5eGdHS1FQMTVKVWlBSTFPbnlXLVFfNXJQV1NXQ0JGdg?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "오늘부터 ‘비대면진료’ 정식 시행",
-      "desc": "오늘부터 ‘비대면진료’ 정식 시행 뉴스후플러스",
-      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78019",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "건보공단, 비대면진료 대상자 확인 서비스 개시",
-      "desc": "건보공단, 비대면진료 대상자 확인 서비스 개시 헬스이슈앤뉴스",
-      "url": "https://www.hin.company/news/articleView.html?idxno=46987",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "비대면진료 문 열렸지만 약 배송은 제한…플랫폼 생존 전략은",
-      "desc": "비대면진료 문 열렸지만 약 배송은 제한…플랫폼 생존 전략은 에너지경제신문",
-      "url": "http://www.ekn.kr/web/view.php?key=20261222028506797",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "비대면 시행 나흘 앞두고 규제 완화…건약 \"플랫폼 감독·법개정 시급\"",
-      "desc": "비대면 시행 나흘 앞두고 규제 완화…건약 \"플랫폼 감독·법개정 시급\" 약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yU1c3WkpsVHRGT2pnNnc2dnd1Vm1GbGFMbERZYUFibTh1R1NJc1RMZjd2dE5XSUtBTWl5d0x2Tlk5aTBDZGJEMmRlTnhfeUhmaWZuc0xzYTlEWFZZQTBfVzJ3bENvYUJnWkpfbg?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "비대면진료 24일 본격 시행...재진 환자 중심, 의원급 원칙",
-      "desc": "비대면진료 24일 본격 시행...재진 환자 중심, 의원급 원칙 현대건강신문",
-      "url": "https://www.hnews.kr/m/page/view.php?no=69978",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
-      "desc": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행 CCBS뉴스",
-      "url": "https://www.toptvkorea.com/news/593773",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "앞으로 병원 가지 않고, 재택 진료·처방 받는다",
-      "desc": "앞으로 병원 가지 않고, 재택 진료·처방 받는다 메디팜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyRzVBbF8xaDItTUZyaGFYaDJDa0llN1I2WVczTEFKcV9NeDJDMjFSVTFEaGlmM2VCdERpc0tuaTdNR0NfZjA2dGdCMm1FRnNpMXNZeTZhVFJFNWQzbEM0MmNKR3JyR0hnZHhuX2VXN3l4d9IBdkFVX3lxTE5RalU3LVB0cFRSZGRQWnFmTDNpUHZGS0NzNjhUYlZoV1ZrY1BzbWNQMmRuVVpJTnVrNi13UFhJZ0E5X19zY00yTE1pLThWZ083MkpJV3FnUW9zU3dHNkdnajFNNERPcXVMQmphOHRLSC12Zk1JaHc?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "비대면진료 24일 제도화…초진은 같은 시·도·7일 처방이 원칙",
-      "desc": "비대면진료 24일 제도화…초진은 같은 시·도·7일 처방이 원칙 KJB광주방송",
-      "url": "http://m.kjb.kr/a.html?uid=7996",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
       "title": "건보공단, 개정 의료법 시행 맞춰 '비대면진료 지원 서비스' 개시",
       "desc": "다만 정식 시스템 구축 전까지 병·의원과 약국의 비대면진료 대상자 확인에 따른 행정 부담을 줄이고 제도 시행 초기 혼선을 낮추기 위해 기존 공단 모바일 앱, 누리집, 요양기관정보마당 등을 활용해 지원 서비스를 우선...",
       "url": "https://www.pharmnews.com/news/articleView.html?idxno=309280",
@@ -12894,22 +12753,6 @@
       "title": "조희대 탄핵심판 본격화·한국은행 운명은 … 이번주(21~25일) 주요 일정",
       "desc": "비대면진료 24일 정식 시행…초진은 7일치 처방, 재진은 제한 완화 시범사업으로 운영돼 온 비대면진료가... 의료기관에서도 진료받을 수 있다. 의약품은 약국 방문 수령이 원칙이지만 섬·벽지 거주자와 장기요양 수급자...",
       "url": "http://www.queen.co.kr/news/articleView.html?idxno=468224",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "소병훈 의원, `사회복지사법` 개정안 대표발의",
-      "desc": "소병훈 의원, `사회복지사법` 개정안 대표발의 시사일보",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kUUgwclA4WV80Wi1FV0s0SEUxd3gwVmRxTXZFV1dQTXlHQU1McGZVMVJTcUtHTkloMUxiTVNJb0VrcmVEazVTZnFpSnk?oc=5",
-      "topics": [],
-      "status": "rejected",
-      "reason": "title_rules"
-    },
-    {
-      "title": "[미래 직업 칼럼] 금주연극학과 교수",
-      "desc": "[미래 직업 칼럼] 금주연극학과 교수 강건문화뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9sSmxSb09tYlc2aUlWbWdSRWJDTG8wRmRXemcxcEhEV2FIUVV3UEkydG1vLXhvSmxiSEFVTW9R?oc=5",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -13747,17 +13590,17 @@
       "reason": "title_rules"
     },
     {
-      "title": "홍성군, '정신보건·생명사랑' 통합... 2030년 One-Line 구축",
-      "desc": "현장에는 정신건강전문요원과 간호사, 사회복지사 등 전문 자격을 갖춘 인력 20명이 상주하며 지역 주민들을 대상으로 체계적이고 전문적인 서비스를 제공한다. 무엇보다 이번 보건소 내 이전은 신체 건강 증진 기능과...",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=514913",
+      "title": "홍성군정신건강복지센터 새 둥지",
+      "desc": "새롭게 문을 연 센터는 연면적 658㎡, 지상 3층 규모로 상담실 5개와 프로그램실 2개 등을 갖췄으며 정신건강전문요원과 간호사, 사회복지사 등 전문 인력 20명이 근무한다. 기존에 별도로 운영되던 센터가 보건소 증축...",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1194188",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
     },
     {
-      "title": "홍성군정신건강복지센터 새 둥지",
-      "desc": "새롭게 문을 연 센터는 연면적 658㎡, 지상 3층 규모로 상담실 5개와 프로그램실 2개 등을 갖췄으며 정신건강전문요원과 간호사, 사회복지사 등 전문 인력 20명이 근무한다. 기존에 별도로 운영되던 센터가 보건소 증축...",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1194188",
+      "title": "홍성군, '정신보건·생명사랑' 통합... 2030년 One-Line 구축",
+      "desc": "현장에는 정신건강전문요원과 간호사, 사회복지사 등 전문 자격을 갖춘 인력 20명이 상주하며 지역 주민들을 대상으로 체계적이고 전문적인 서비스를 제공한다. 무엇보다 이번 보건소 내 이전은 신체 건강 증진 기능과...",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=514913",
       "topics": [],
       "status": "rejected",
       "reason": "title_rules"
@@ -14219,56 +14062,6 @@
       "reason": "title_rules"
     },
     {
-      "title": "(비대면진료 제도화)①이해관계에 따라 오락가락…누더기 제도 빈축",
-      "desc": "(비대면진료 제도화)①이해관계에 따라 오락가락…누더기 제도 빈축 뉴스토마토",
-      "url": "https://www.newstomato.com/ReadNews.aspx?no=1325052",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "비대면진료 24일 정식 시행 … 의료 접근성 확대와 환자 안전 사이 ‘줄다리기’",
-      "desc": "비대면진료 24일 정식 시행 … 의료 접근성 확대와 환자 안전 사이 ‘줄다리기’ 헬스오",
-      "url": "https://healtho.co.kr/m/view.php?idx=152124",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "정식 시행 앞둔 비대면진료, 초진 문턱 높아진다",
-      "desc": "정식 시행 앞둔 비대면진료, 초진 문턱 높아진다 데일리바이트",
-      "url": "https://www.mydailybyte.com/post/%EB%B9%84%EB%8C%80%EB%A9%B4%EC%A7%84%EB%A3%8C-%EC%A0%95%EC%8B%9D-%EC%8B%9C%ED%96%89-2612",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "비대면진료 제도화 앞둔 플랫폼…배송·자격 확인 개편 분주",
-      "desc": "비대면진료 제도화 앞둔 플랫폼…배송·자격 확인 개편 분주 쿠키뉴스",
-      "url": "https://www.kukinews.com/article/view/kuk202612180121",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
-      "title": "[공공돋보기] 비대면진료의 빛과 그림자",
-      "desc": "[공공돋보기] 비대면진료의 빛과 그림자 공공뉴스",
-      "url": "https://www.00news.co.kr/news/articleView.html?idxno=109058",
-      "topics": [
-        "pharm"
-      ],
-      "status": "candidate",
-      "reason": "metadata_unavailable"
-    },
-    {
       "title": "[Q&A] 비만치료제·항우울제도 비대면 처방 되나요?",
       "desc": "반대로 최근 6개월 안에 같은 증상으로 직접 찾아가 진료받은 병원이라면 비대면 진료라도 약 처방 기간에... 비대면 진료를 실시하는 의료기관에 전화하거나 의료기관의 누리집, 또는 비대면 진료를 중개하는 플랫폼...",
       "url": "https://www.hani.co.kr/arti/society/health/1292846.html",
@@ -14303,23 +14096,89 @@
       ],
       "status": "candidate",
       "reason": "metadata_unavailable"
+    },
+    {
+      "title": "비대면 초진 처방, 7일로 제한…안과 질환 화상진료 의무화",
+      "desc": "이번 시행규칙 논의 과정에서 비대면 진료 중개 플랫폼 업체들은 초진의 처방일수를 제한하면 의료 이용... 13세 미만 환자도 화상 통신으로만 비대면 진료를 받을 수 있습니다. 의약품을 집으로 배송할 경우 환자를 대신해...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743494&ref=A",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "대마도 냉장 택배까지 마비시킨 비만약 원정 구매, '스시자로' [지식용...",
+      "desc": "부산에서 배로 1시간 반 거리인 대마도에는 비대면 진료 후 냉장 택배를 수령하려는 한국인들이 몰려 현지... 심지어 들여온 약을 중고거래 플랫폼 등에서 되팔거나 지인에게 나눠주는 사례까지 적발되고 있는데, 이는...",
+      "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251740",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[2026년 10대뉴스⑨] 위고비·마운자로에 국산 비만약 가세…가격·급여...",
+      "desc": "창고형 약국 확산에 대응한 규제 입법부터 비대면진료 제도화와 약 배송 논쟁, 통합돌봄 시행과 대체조제... 에페는 한미약품의 독자 플랫폼 기술인 '랩스커버리(LAPSCOVERY)'가 적용된 주 1회 투여 제제로, 당뇨를 동반하지...",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551566",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[국경 넘는 다이어트]中 약값 싸지만 품절 진땀, 日 구매 쉽지만 불법 유...",
+      "desc": "약 59만1000원). 국내 12주분 약값(164만4000원)보다 105만3000원 적었다. 취재 사례를 기준으로 약값은 롄윈강이 저렴했고 구매 절차는 요나고가 간편했다. 한국인 구매객을 겨냥한 서비스는 비대면 진료와 호텔 배송으로...",
+      "url": "https://view.asiae.co.kr/article/2026121510385841355",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "‘스시자로’ 이어 ‘마라자로’",
+      "desc": "호텔 배송 일정까지 챙겨 준다는 내용이다. 여행객이 내는 마운자로(용량 2.5㎎) 4주분 약값은 7만~9만원으로 알려졌다. 비대면 진료 플랫폼 닥터나우가 조사한 국내 약국 2128곳 평균가(29만7000원)의 20~30% 수준에...",
+      "url": "https://www.chosun.com/national/welfare-medical/2026/12/15/AIGLE54QHBDSVMZFXOQ4BDUSJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "비대면진료 D-10…'규제 사수' vs '바리케이드 철거' 막판 격돌",
+      "desc": "약 배송 역시 섬·벽지 거주자, 장기요양 수급자, 등록장애인, 일부 감염병 환자, 희귀질환자 등 5개 예외군에만 허용된다. 이와 함께 의료기관의 비대면진료 건수는 반기별 전체 진료의 30% 이내로 묶이고, 의료인별 반기...",
+      "url": "https://www.news1.kr/bio/general/6386089",
+      "topics": [
+        "pharm"
+      ],
+      "status": "candidate",
+      "reason": "metadata_unavailable"
+    },
+    {
+      "title": "[메디파나뉴스 선정] 2026년 약업계 10대 뉴스",
+      "desc": "집회 말미에는 민간 플랫폼의 환자 유인 행위를 규제하고 공적 전자처방전 전달체계와 공공 비대면진료 플랫폼을 구축할 것을 요구하는 결의문을 채택했다. 약사회 비대위는 9월 21일 기자간담회에서 약 배송 전면...",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423636",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
+    },
+    {
+      "title": "[메디파나뉴스 선정] 2026년 의료계 10대 뉴스",
+      "desc": "특히 처방일수 제한과 약 배송 허용 범위, 공적 전자처방전 시스템 도입 방식 등을 두고 의료계와 약업계, 비대면진료 플랫폼 업계가 각기 다른 입장을 내세우며 충돌했다. 정부는 섬·벽지 거주자와 거동불편자 등 5개...",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423637",
+      "topics": [],
+      "status": "rejected",
+      "reason": "title_rules"
     }
   ],
   "stop_reason": "candidate_budget",
   "days": 4,
   "backfill": false,
-  "cutoff": "2026-12-20T16:09:31.236618+00:00",
+  "cutoff": "2026-12-20T17:10:49.024965+00:00",
   "config_hash": "a8668ce19f6f0aaf",
   "planned_queries": 60,
   "max_candidates": 400,
   "pages": 2,
   "candidate_count": 400,
-  "accepted": 320,
+  "accepted": 350,
   "workers": {
     "decode": 16,
     "pages": 16
   },
-  "elapsed_seconds": 24,
+  "elapsed_seconds": 21,
   "titles": {
     "tried": 4,
     "fixed": 0
