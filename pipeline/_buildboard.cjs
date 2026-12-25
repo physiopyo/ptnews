@@ -114,6 +114,13 @@ const stmts = [
 ];
 
 const docs = [
+  { title: '자동차보험 심사지침 개정 공고 (교통사고 환자 도수치료 적용기준 삭제)', org: '건강보험심사평가원 공고 제2026-285호 (대한병원협회 게시) · 2026.12.23', url: 'https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47922' },
+  { title: '도수치료 급여기준 개정안 행정예고 3종 (수술·골절·소아사경 인정횟수 확대, 질의응답 개정사항 포함)', org: "보건복지부 공고 제2026-1004~1006호 · 2026.12.16 · 국민생각함에서 '내용: 도수치료'로 검색", url: 'https://www.epeople.go.kr/nep/thk/elecPbl/elecPblntcList.npaid' },
+  { title: '도수치료 급여기준·상대가치점수 개정안 의결, 2027년 1월 시행 예정 (제21차 건정심)', org: '보건복지부 보도자료 · 2026.11.27', url: 'https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492696' },
+  { title: '도수치료 관리급여, 국민 궁금증에 대해 설명드립니다', org: '보건복지부 보도참고자료 · 2026.7.7', url: 'https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1491179' },
+  { title: '도수치료 관리급여 7월 1일 시행 (도수치료 급여기준 Q&A PDF 첨부)', org: '보건복지부 보도자료 · 2026.7.1', url: 'https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1491109' },
+  { title: '체외충격파 치료 관련 실손보험금 분쟁해결기준 (비급여 진료 설명서·동의서 양식 포함)', org: '금융감독원 분쟁해결기준 · 2026.6.30', url: 'https://www.fss.or.kr/fss/job/fncCnflPrcdnt/view.do?prcdntSlno=20&menuNo=201194&pageIndex=1' },
+  { title: '체외충격파 치료 실손보험 분쟁조정기준 마련', org: '금융감독원 보도자료 · 2026.6.24', url: 'https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218809&menuNo=200218' },
   { title: '「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정 (확정고시)', org: '보건복지부 고시 · 2026.6.29', url: 'https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1491036&tag=&nPage=1' },
   { title: '「선별급여 지정 및 실시 등에 관한 기준」 일부개정고시 (확정)', org: '보건복지부 고시 · 2026.6.29', url: 'https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1491037&tag=&nPage=1' },
   { title: '「요양급여의 적용기준 및 방법에 관한 세부사항」 일부개정고시 (확정)', org: '보건복지부 고시 · 2026.6.29', url: 'https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1491038&tag=&nPage=1' },
@@ -125,7 +132,7 @@ const docs = [
   { title: '도수치료 관리급여 전환 위한 3종 고시 개정안 행정예고 (고시 원문·질의응답 PDF)', org: '보건복지부 보도자료 · 2026.6.19', url: 'https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1490937&mid=a10503010100' },
   { title: '도수치료 회당 4만원대 수가 적용, 주2회·연간 최대 24회 제한 (제10차 건정심 의결)', org: '보건복지부 보도자료 · 2026.6.4', url: 'https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1490729' },
   { title: '도수치료 등 관리급여 적용 항목 선정 (비급여관리정책협의체)', org: '보건복지부 보도자료 · 2025.12.9', url: 'https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1488167&act=view' },
-  { title: '자동차보험진료수가에 관한 기준 (자보 도수치료 단가·인정기준 원문)', org: '국토교통부 고시 · 국가법령정보센터', url: 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000242216' },
+  { title: '자동차보험진료수가에 관한 기준 (자보 도수치료 단가·인정기준 원문)', org: '국토교통부 고시 제2025-369호 · 국가법령정보센터 · 2025.6.30', url: 'https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000261136' },
   { title: '(의료기관 안내용) 도수치료 산재보험 업무처리 방법 안내', org: '근로복지공단 고용·산재보험 토탈서비스 공지 · 2026.6.29', url: 'https://total.comwel.or.kr/' }
 ];
 
@@ -138,7 +145,7 @@ const notices = [
   { badge: '상시', color: '#2E7D5A', date: '상시', always: true, title: '전국임상물리치료사연대\n단체 가입·연판장 참여', link: 'https://pt-vote.web.app/', linkLabel: '단체 가입·연판장 참여 →', body: `단체 가입 : 전국임상물리치료사연대 가입 신청을 상시 접수합니다.
 연판장 참여 : 도수치료 관리급여 정책 대응 연판장 서명에 상시 참여할 수 있습니다.
 아래 버튼에서 단체 가입과 연판장 작성에 함께해 주세요.` },
-  { badge: '국회 청원', color: '#3A6EA5', date: '7.2', title: '국회 국민동의청원 「중증장애인 등 환자 치료권 보장 위한 도수치료 관리급여 정책 재검토 요청」', body: `요지 : 도수치료 주 2회·연간 최대 24회 제한이 중증장애인·희귀질환자의 재활 연속성을 침해한다고 보고, 상병코드별 예외 조항 도입과 정책 전면 재검토를 요구
+  { badge: '국회 청원', color: '#3A6EA5', date: '7.2', title: '국회 국민동의청원 「중증장애인 등 환자 치료권 보장 위한 도수치료 관리급여 정책 재검토 요청」 (마감)', body: `요지 : 도수치료 주 2회·연간 최대 24회 제한이 중증장애인·희귀질환자의 재활 연속성을 침해한다고 보고, 상병코드별 예외 조항 도입과 정책 전면 재검토를 요구
 소관위원회 : 보건복지위원회
 청원 진행 기간 : 2026년 7월 2일 ~ 8월 1일
 참여 방법 : 국회 국민동의청원(petitions.assembly.go.kr) 온라인 동의·의견 등록
@@ -580,13 +587,14 @@ function newsHTML(){
 }
 function petCard(p,strong){
  var badgeStyle=strong?'color:#fff;background:var(--accent)':'color:#7a746c;background:#f0ece5';
+ var closed=!_pvis(p);if(closed){strong=false;badgeStyle='color:#fff;background:#8a857c';}
  var barColor=strong?'var(--accent)':'#8a857c';var barBg=strong?'#ededed':'#efece5';
  return '<div style="background:#fff;border:1px solid #ececec;border-radius:15px;padding:22px 24px">'
-  +'<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><span style="font-size:11.5px;font-weight:700;border-radius:6px;padding:4px 10px;'+badgeStyle+'">D-'+p.dday+' · '+esc(p.dl)+'</span><span style="font-size:12.5px;color:var(--sub)">동의 '+esc(p.count)+'명 · '+p.pct+'%</span></div>'
+  +'<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><span style="font-size:11.5px;font-weight:700;border-radius:6px;padding:4px 10px;'+badgeStyle+'">'+(closed?'마감 · '+esc(p.deadline)+' 종료':'D-'+p.dday+' · '+esc(p.dl))+'</span><span style="font-size:12.5px;color:var(--sub)">'+(closed?'최종 동의 ':'동의 ')+esc(p.count)+'명 · '+p.pct+'%</span></div>'
   +'<h3 style="margin:0 0 10px;font-family:\\'Noto Serif KR\\',serif;font-weight:700;font-size:18px;line-height:1.5;letter-spacing:-.3px">'+esc(p.title)+'</h3>'
   +'<p style="margin:0 0 14px;font-size:13.5px;line-height:1.7;color:#5c5850">'+esc(p.desc)+'</p>'
   +'<div style="height:6px;border-radius:4px;background:'+barBg+';overflow:hidden;margin-bottom:16px"><div style="width:'+p.pct+'%;height:100%;background:'+barColor+'"></div></div>'
-  +'<a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13.5px;font-weight:700;'+(strong?'color:#fff;background:var(--accent)':'color:var(--ink);border:1.5px solid #d9d4ca')+';border-radius:10px;padding:11px 22px;text-decoration:none">국회 국민동의청원 참여</a>'
+  +'<a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13.5px;font-weight:700;'+(strong?'color:#fff;background:var(--accent)':'color:var(--ink);border:1.5px solid #d9d4ca')+';border-radius:10px;padding:11px 22px;text-decoration:none">'+(closed?'국회 청원 페이지 보기':'국회 국민동의청원 참여')+'</a>'
  +'</div>';
 }
 function petHTML(){return '<div style="display:flex;flex-direction:column;gap:16px">'+DATA.petitions.map(function(p,i){return petCard(p,i===0);}).join('')+'</div>';}
@@ -736,7 +744,7 @@ function renderRail(){
   ytBox
   +surveyBox
   +'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><h3 style="margin:0'+(noticeRows?' 0 6px':'')+';font-weight:700;font-size:13px">공지사항</h3>'+noticeRows+'</div>'
-  +'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:10px"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent)"></span><h3 style="margin:0;font-weight:700;font-size:13px">진행 중 청원</h3></div>'+pets+'</div>';
+  +(pets?'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:10px"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent)"></span><h3 style="margin:0;font-weight:700;font-size:13px">진행 중 청원</h3></div>'+pets+'</div>':'');
 }
 function renderLB(){
  var el=document.getElementById('lb');
