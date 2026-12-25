@@ -778,8 +778,20 @@ render();
 })();`;
 
 const DATA_FILE = process.env.PV === '1' ? 'preview-data.js' : 'data.js';
-// Data ships as a separate script so the HTML stays small and readable text comes first.
-const DATA_JS = 'var DATA=' + JSON.stringify(DATA).replace(/</g, '\\u003c') + ';\n';
+const BUZZ_FILE = process.env.PV === '1' ? 'preview-data-buzz.js' : 'data-buzz.js';
+// Data ships as separate scripts so the HTML stays small and readable text comes first.
+// Cloudflare Pages rejects any file over 25 MiB, so buzz history has its own file and
+// fields the page never reads stay out (they remain in _news/*.json and buzz_archive).
+const COLLECTOR_ONLY = ['topic_evidence', 'search_urls', 'retrieval_status', 'img_checked'];
+const pageArticles = articles.map(function (a) {
+  const out = Object.assign({}, a);
+  COLLECTOR_ONLY.forEach(function (k) { delete out[k]; });
+  return out;
+});
+const pageBuzz = Object.assign({}, BUZZ, { naver: Object.assign({}, BUZZ.naver, { hourly: undefined }) });
+const toScript = function (value) { return JSON.stringify(value).replace(/</g, '\\u003c') + ';\n'; };
+const DATA_JS = 'var DATA=' + toScript(Object.assign({}, DATA, { articles: pageArticles, buzz: undefined }));
+const BUZZ_JS = 'DATA.buzz=' + toScript(pageBuzz);
 const HTML = '<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
   // The old pages.dev address and www keep working but move visitors to the one public address.
   + '<script>(function(h){if(h==="ptnews.pages.dev"||h==="www.ptjoin.com")location.replace("' + SITE + '"+location.pathname+location.search+location.hash)})(location.hostname)</script>'
@@ -797,11 +809,12 @@ const HTML = '<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta n
   + '<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">'
   + '<script src="d3.layout.cloud.min.js"></script>'
   + '<style>' + CSS + '</style></head><body>' + BODY
-  + '<script src="' + DATA_FILE + '?v=' + shortHash(DATA_JS) + '"></script><script>' + CLIENT + '</script></body></html>';
+  + '<script src="' + DATA_FILE + '?v=' + shortHash(DATA_JS) + '"></script><script src="' + BUZZ_FILE + '?v=' + shortHash(BUZZ_JS) + '"></script><script>' + CLIENT + '</script></body></html>';
 
 const OUT = process.env.PV === '1' ? '웹/board/preview.html' : '웹/board/index.html';
 fs.mkdirSync('웹/board/img', { recursive: true });
 fs.writeFileSync('웹/board/' + DATA_FILE, DATA_JS, 'utf8');
+fs.writeFileSync('웹/board/' + BUZZ_FILE, BUZZ_JS, 'utf8');
 fs.writeFileSync(OUT, HTML, 'utf8');
 fs.writeFileSync('웹/board/sitemap.xml', SITEMAP, 'utf8');
 fs.writeFileSync('웹/board/llms.txt', LLMS_TXT, 'utf8');
@@ -810,5 +823,5 @@ GUIDE_PAGES.forEach(function (g) {
   fs.mkdirSync('웹/board/guide/' + g.slug, { recursive: true });
   fs.writeFileSync('웹/board/guide/' + g.slug + '/index.html', guidePageHTML(g), 'utf8');
 });
-console.log('생성:', OUT, (HTML.length / 1024).toFixed(0) + 'KB', DATA_FILE, (DATA_JS.length / 1024).toFixed(0) + 'KB', 'guides', GUIDE_PAGES.length);
+console.log('생성:', OUT, (HTML.length / 1024).toFixed(0) + 'KB', DATA_FILE, (DATA_JS.length / 1024).toFixed(0) + 'KB', BUZZ_FILE, (BUZZ_JS.length / 1024).toFixed(0) + 'KB', 'guides', GUIDE_PAGES.length);
 console.log('articles:', articles.length, '(ko', ko.length, 'press', press.length, 'insure', insure.length, ') stmts:', stmts.length);

@@ -62,11 +62,14 @@ function buildBoard(fixtures = {}) {
     source + "\nglobalThis.result = DATA; globalThis.sourceBuzz = buzz;",
     context,
   );
-  const dataTag = /<script src="data\.js\?v=[0-9a-f]+"><\/script>/;
-  assert.match(output, dataTag, "page loads data from a separate script");
+  const dataTags = /<script src="data\.js\?v=[0-9a-f]+"><\/script><script src="data-buzz\.js\?v=[0-9a-f]+"><\/script>/;
+  assert.match(output, dataTags, "page loads data, then buzz, from separate scripts");
   assert.ok(!/var DATA=/.test(output), "data is not inlined in the page");
-  // Tests run the page as one document, so put the data script back in place.
-  output = output.replace(dataTag, () => "<script>" + extra["웹/board/data.js"] + "</script>");
+  const shipped = extra["웹/board/data.js"] + extra["웹/board/data-buzz.js"];
+  for (const key of ["topic_evidence", "search_urls", "retrieval_status", "img_checked", "hourly"])
+    assert.ok(!shipped.includes(`"${key}":`), key + " stays out of the page data");
+  // Tests run the page as one document, so put the data scripts back in place.
+  output = output.replace(dataTags, () => "<script>" + shipped + "</script>");
   for (const match of output.matchAll(
     /<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g,
   )) {
@@ -76,7 +79,7 @@ function buildBoard(fixtures = {}) {
   }
   assert.deepEqual(
     writes.filter((p) => !p.startsWith("웹/board/buzzwords/") && !p.startsWith("웹/board/guide/")),
-    ["웹/board/data.js", "웹/board/index.html", "웹/board/sitemap.xml", "웹/board/llms.txt", "웹/board/404.html"],
+    ["웹/board/data.js", "웹/board/data-buzz.js", "웹/board/index.html", "웹/board/sitemap.xml", "웹/board/llms.txt", "웹/board/404.html"],
     "builder writes only generated site files",
   );
   return {

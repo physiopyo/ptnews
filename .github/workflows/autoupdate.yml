@@ -134,7 +134,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           rm -rf cfdist && mkdir cfdist
-          cp index.html data.js cfdist/
+          cp index.html data.js data-buzz.js cfdist/
           if [ -f d3.layout.cloud.min.js ]; then cp d3.layout.cloud.min.js cfdist/; fi
           cp -r img cfdist/
           cp -r guide cfdist/
