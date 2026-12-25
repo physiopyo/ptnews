@@ -115,8 +115,11 @@ if (require.main === module) {
     ],
     "pharm.json": [{ title: "재수집", url: "https://a.kr/news?idxno=1" }],
     "buzz_recovered.json": {},
+    "coaction.json": { updated: "9.27 15시 기준" },
+    "news_updated.json": { updated_at: "2026-12-31T15:05:00Z" },
   };
   const { output, data } = buildBoard(fixture);
+  assert.equal(data.updated, "1.1 00:05 기준", "news label shows the last collection in Korean time");
   const articles = data.articles;
   assert.equal(articles.length, 4);
   const curated = articles.find((a) => a.ch === "ko");

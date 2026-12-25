@@ -16,7 +16,7 @@ class IntegrationTests(unittest.TestCase):
     def test_scheduled_path_runs_allied_news_and_persisted_collectors(self):
         calls = []
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {}, clear=True), \
-             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys') as cleanup, \
+             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'NEWS', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys') as cleanup, \
              patch.object(ci, 'sync_output') as sync, patch.object(ci, 'log'), \
              patch.object(ci, 'run', side_effect=lambda args, label='', must=False: calls.append((args,label,must)) or 0):
             ci.main()
@@ -30,7 +30,7 @@ class IntegrationTests(unittest.TestCase):
     def run_main(self, env):
         calls = []
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, env, clear=True), \
-             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys'), \
+             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'NEWS', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys'), \
              patch.object(ci, 'sync_output'), patch.object(ci, 'log'), \
              patch.object(ci, 'run', side_effect=lambda args, label='', must=False: calls.append((args, label)) or 0):
             ci.main()
@@ -54,10 +54,18 @@ class IntegrationTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(SystemExit):
                 self.run_main({'BACKFILL_DAYS': value})
 
+    def test_news_time_moves_only_when_a_news_collector_succeeds(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ci, 'NEWS', tmp), patch.object(ci, 'log'):
+            stamp = Path(tmp) / 'news_updated.json'
+            ci.mark_news_updated([1, 1, 1, 1])
+            self.assertFalse(stamp.exists())
+            ci.mark_news_updated([1, 0, 1, 1])
+            self.assertRegex(stamp.read_text(encoding='utf-8'), r'"updated_at": "\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ"')
+
     def test_build_only_does_not_run_collectors(self):
         calls = []
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {'SKIP_FETCH':'1'}, clear=True), \
-             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys'), \
+             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'NEWS', tmp), patch.object(ci, 'write_keys'), patch.object(ci, 'remove_keys'), \
              patch.object(ci, 'sync_output'), patch.object(ci, 'log'), \
              patch.object(ci, 'run', side_effect=lambda args, label='', must=False: calls.append(label) or 0):
             ci.main()
@@ -88,7 +96,7 @@ class IntegrationTests(unittest.TestCase):
 
     def test_partial_key_creation_is_always_cleaned(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(ci, 'NEWS', tmp), \
-             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'log'):
+             patch.object(ci, 'PIPE', tmp), patch.object(ci, 'NEWS', tmp), patch.object(ci, 'log'):
             def incomplete_write():
                 (Path(tmp)/'naver_key.json').write_text('fixture only')
                 raise OSError('simulated second-file failure')

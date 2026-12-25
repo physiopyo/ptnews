@@ -346,7 +346,14 @@ const LABOR_WITH_WEBSITES = Object.assign({}, LABOR, { providers: (LABOR.provide
   return entry ? Object.assign({}, provider, { website: entry.url }) : provider;
 }) });
 const youtube = { id: '4k17IjvFGEc', title: '관리급여 관련 유튜브', url: 'https://youtu.be/4k17IjvFGEc', thumb: 'https://img.youtube.com/vi/4k17IjvFGEc/hqdefault.jpg' };
-const DATA = { articles, petitions, stmts, docs, notices, guide, opinion, buzz: BUZZ, labor: LABOR_WITH_WEBSITES, koreaMap: KOREA_MAP, youtube, updated: (CO.updated || '') };
+// Last successful news collection in Korean time, written by autoupdate_ci.py.
+function newsUpdated(iso) {
+  const t = Date.parse(iso || '');
+  if (isNaN(t)) return '';
+  const k = new Date(t + 9 * 3600000);
+  return (k.getUTCMonth() + 1) + '.' + k.getUTCDate() + ' ' + k.toISOString().slice(11, 16) + ' 기준';
+}
+const DATA = { articles, petitions, stmts, docs, notices, guide, opinion, buzz: BUZZ, labor: LABOR_WITH_WEBSITES, koreaMap: KOREA_MAP, youtube, updated: newsUpdated(J('news_updated.json', {}).updated_at) };
 
 const SITE = 'https://ptjoin.com';
 function hesc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

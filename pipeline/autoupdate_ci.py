@@ -53,6 +53,15 @@ def remove_keys():
             os.remove(f)
 
 
+def mark_news_updated(codes):
+    """뉴스 탭의 '갱신' 시각. 뉴스 수집이 하나라도 성공했을 때만 앞으로 간다(빌드만 돌리면 그대로)."""
+    if 0 not in codes:
+        log('뉴스 수집 전부 실패 -> 갱신 시각 유지')
+        return
+    with open(os.path.join(NEWS, 'news_updated.json'), 'w', encoding='utf-8') as f:
+        json.dump({'updated_at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}, f)
+
+
 def sync_output():
     board = os.path.join(PIPE, '웹', 'board')
     for name, dst in (('index.html', 'index.html'), ('data.js', 'data.js'), ('data-buzz.js', 'data-buzz.js'), ('sitemap.xml', 'sitemap.xml'), ('llms.txt', 'llms.txt'), ('404.html', '404.html')):
@@ -142,10 +151,11 @@ def main():
     try:
         write_keys()
         if not skip:
-            run([PY, os.path.join(NEWS, 'fetch_press.py')], 'press')
-            run([PY, os.path.join(NEWS, 'fetch_ko.py')], 'ko')
-            run([PY, os.path.join(NEWS, 'fetch_insure.py')], 'insure')
-            run([PY, os.path.join(NEWS, 'fetch_allied.py')] + allied_args, 'allied-news')
+            news = [run([PY, os.path.join(NEWS, 'fetch_press.py')], 'press'),
+                    run([PY, os.path.join(NEWS, 'fetch_ko.py')], 'ko'),
+                    run([PY, os.path.join(NEWS, 'fetch_insure.py')], 'insure'),
+                    run([PY, os.path.join(NEWS, 'fetch_allied.py')] + allied_args, 'allied-news')]
+            mark_news_updated(news)
             run([PY, os.path.join(NEWS, 'fetch_buzz.py')], 'buzz-google')
             run([PY, os.path.join(NEWS, 'fetch_buzz_naver.py')] + naver_args, 'buzz-naver')
         run([NODE, os.path.join(PIPE, '_buildboard.cjs')], 'build', must=True)
