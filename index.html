@@ -69,7 +69,7 @@ html,body{margin:0}body{background:var(--bg);font-family:'Noto Sans KR',system-u
     </div>
   </div>
   <footer class="credit"><strong>© 2026 PTJoin (PT뉴스)</strong> · 문의 <a href="mailto:pyo@ptjoin.com">pyo@ptjoin.com</a><br>상호 같이움직 · 대표 김경표 · 사업자등록번호 510-21-94714</footer>
-</div></div><div id="lb"></div><script src="data.js?v=5303d705"></script><script src="data-buzz.js?v=3f55f90d"></script><script>(function(){
+</div></div><div id="lb"></div><script src="data.js?v=958e31ca"></script><script src="data-buzz.js?v=14982084"></script><script>(function(){
 "use strict";
 /* Calendar-scaled SVG chart. Missing observations are never interpolated. */
 (function (root, factory) {
@@ -2481,13 +2481,14 @@ function newsHTML(){
 }
 function petCard(p,strong){
  var badgeStyle=strong?'color:#fff;background:var(--accent)':'color:#7a746c;background:#f0ece5';
+ var closed=!_pvis(p);if(closed){strong=false;badgeStyle='color:#fff;background:#8a857c';}
  var barColor=strong?'var(--accent)':'#8a857c';var barBg=strong?'#ededed':'#efece5';
  return '<div style="background:#fff;border:1px solid #ececec;border-radius:15px;padding:22px 24px">'
-  +'<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><span style="font-size:11.5px;font-weight:700;border-radius:6px;padding:4px 10px;'+badgeStyle+'">D-'+p.dday+' · '+esc(p.dl)+'</span><span style="font-size:12.5px;color:var(--sub)">동의 '+esc(p.count)+'명 · '+p.pct+'%</span></div>'
+  +'<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><span style="font-size:11.5px;font-weight:700;border-radius:6px;padding:4px 10px;'+badgeStyle+'">'+(closed?'마감 · '+esc(p.deadline)+' 종료':'D-'+p.dday+' · '+esc(p.dl))+'</span><span style="font-size:12.5px;color:var(--sub)">'+(closed?'최종 동의 ':'동의 ')+esc(p.count)+'명 · '+p.pct+'%</span></div>'
   +'<h3 style="margin:0 0 10px;font-family:\'Noto Serif KR\',serif;font-weight:700;font-size:18px;line-height:1.5;letter-spacing:-.3px">'+esc(p.title)+'</h3>'
   +'<p style="margin:0 0 14px;font-size:13.5px;line-height:1.7;color:#5c5850">'+esc(p.desc)+'</p>'
   +'<div style="height:6px;border-radius:4px;background:'+barBg+';overflow:hidden;margin-bottom:16px"><div style="width:'+p.pct+'%;height:100%;background:'+barColor+'"></div></div>'
-  +'<a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13.5px;font-weight:700;'+(strong?'color:#fff;background:var(--accent)':'color:var(--ink);border:1.5px solid #d9d4ca')+';border-radius:10px;padding:11px 22px;text-decoration:none">국회 국민동의청원 참여</a>'
+  +'<a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="display:inline-block;font-size:13.5px;font-weight:700;'+(strong?'color:#fff;background:var(--accent)':'color:var(--ink);border:1.5px solid #d9d4ca')+';border-radius:10px;padding:11px 22px;text-decoration:none">'+(closed?'국회 청원 페이지 보기':'국회 국민동의청원 참여')+'</a>'
  +'</div>';
 }
 function petHTML(){return '<div style="display:flex;flex-direction:column;gap:16px">'+DATA.petitions.map(function(p,i){return petCard(p,i===0);}).join('')+'</div>';}
@@ -2637,7 +2638,7 @@ function renderRail(){
   ytBox
   +surveyBox
   +'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><h3 style="margin:0'+(noticeRows?' 0 6px':'')+';font-weight:700;font-size:13px">공지사항</h3>'+noticeRows+'</div>'
-  +'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:10px"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent)"></span><h3 style="margin:0;font-weight:700;font-size:13px">진행 중 청원</h3></div>'+pets+'</div>';
+  +(pets?'<div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px"><div style="display:flex;align-items:center;gap:7px;margin-bottom:10px"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent)"></span><h3 style="margin:0;font-weight:700;font-size:13px">진행 중 청원</h3></div>'+pets+'</div>':'');
 }
 function renderLB(){
  var el=document.getElementById('lb');
