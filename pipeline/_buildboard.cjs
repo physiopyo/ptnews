@@ -96,21 +96,40 @@ const petitions = [
 ];
 
 const stmts = [
-  { date: '6.15', org: '대한림프도수치료학회 (KALMT)', badge: '최초', pages: ['img/stmt/lymph.webp'] },
-  { date: '6.16', org: '대한골반건강물리치료학회', badge: '', pages: ['img/stmt/gb1.webp', 'img/stmt/gb2.webp', 'img/stmt/gb3.webp', 'img/stmt/gb4.webp', 'img/stmt/gb5.webp', 'img/stmt/gb6.webp'] },
-  { date: '6.16', org: '대한소아통합수기물리치료학회 (KPIMT)', badge: '', pages: ['img/stmt/kpimt1.webp', 'img/stmt/kpimt2.webp', 'img/stmt/kpimt3.webp'] },
-  { date: '6.16', org: '대한물리치료사협회 경근분과학회', badge: '', pages: ['img/stmt/gyeong.webp'] },
-  { date: '6.17', org: '대한정형도수물리치료학회 부산지부', badge: '', pages: ['img/stmt/busan.webp'] },
-  { date: '6.17', org: '대한기능도수물리치료학회 (FMT)', badge: '', pages: ['img/stmt/fmt1.webp', 'img/stmt/fmt2.webp', 'img/stmt/fmt3.webp'] },
-  { date: '6.19', org: '대한정형도수물리치료학회 광주지부', badge: '', pages: ['img/stmt/gwangju.webp'] },
-  { date: '6.20', org: '대한정형도수물리치료학회 충남지부', badge: '', pages: ['img/stmt/chungnam.webp'] },
-  { date: '6.22', org: '대한근골격발란스테이핑물리치료학회 서울시회', badge: '', pages: ['img/stmt/balance1.webp', 'img/stmt/balance2.webp'] },
-  { date: '6.23', org: '대한연부조직도수물리치료학회 (KAS)', badge: '', pages: ['img/stmt/yeonbu1.webp', 'img/stmt/yeonbu2.webp'] },
-  { date: '6.23', org: 'APPI (Team APPI)', badge: '', pages: ['img/stmt/appi1.jpg', 'img/stmt/appi2.jpg', 'img/stmt/appi3.jpg', 'img/stmt/appi4.jpg'] },
-  { date: '6.23', org: '대한칼텐보른-에브엔스 정형도수물리치료학회 (KEOMT)', badge: '', pages: ['img/stmt/keomt1.png', 'img/stmt/keomt2.png'] },
-  { date: '6.23', org: '대한근골격 ESWT 물리치료연구회', badge: '', pages: ['img/stmt/eswt1.webp', 'img/stmt/eswt2.webp'] },
-  { date: '6.23', org: '대한자세운동과학회', badge: '', pages: ['img/stmt/jase1.webp', 'img/stmt/jase2.webp', 'img/stmt/jase3.webp'] },
-  { date: '6.27', org: '37대 전국물리치료(학)과 학생학술연구회', badge: '전국학생회', pages: ['img/stuhak1.webp', 'img/stuhak2b.webp'] }
+  { date: '6.15', topic: '관리급여', org: '대한림프도수치료학회 (KALMT)', badge: '최초', pages: ['img/stmt/lymph.webp'] },
+  { date: '6.16', topic: '관리급여', org: '대한골반건강물리치료학회', badge: '', pages: ['img/stmt/gb1.webp', 'img/stmt/gb2.webp', 'img/stmt/gb3.webp', 'img/stmt/gb4.webp', 'img/stmt/gb5.webp', 'img/stmt/gb6.webp'] },
+  { date: '6.16', topic: '관리급여', org: '대한소아통합수기물리치료학회 (KPIMT)', badge: '', pages: ['img/stmt/kpimt1.webp', 'img/stmt/kpimt2.webp', 'img/stmt/kpimt3.webp'] },
+  { date: '6.16', topic: '관리급여', org: '대한물리치료사협회 경근분과학회', badge: '', pages: ['img/stmt/gyeong.webp'] },
+  { date: '6.17', topic: '관리급여', org: '대한정형도수물리치료학회 부산지부', badge: '', pages: ['img/stmt/busan.webp'] },
+  { date: '6.17', topic: '관리급여', org: '대한기능도수물리치료학회 (FMT)', badge: '', pages: ['img/stmt/fmt1.webp', 'img/stmt/fmt2.webp', 'img/stmt/fmt3.webp'] },
+  { date: '6.19', topic: '관리급여', org: '대한정형도수물리치료학회 광주지부', badge: '', pages: ['img/stmt/gwangju.webp'] },
+  { date: '6.20', topic: '관리급여', org: '대한정형도수물리치료학회 충남지부', badge: '', pages: ['img/stmt/chungnam.webp'] },
+  { date: '6.22', topic: '관리급여', org: '대한근골격발란스테이핑물리치료학회 서울시회', badge: '', pages: ['img/stmt/balance1.webp', 'img/stmt/balance2.webp'] },
+  { date: '6.23', topic: '관리급여', org: '대한연부조직도수물리치료학회 (KAS)', badge: '', pages: ['img/stmt/yeonbu1.webp', 'img/stmt/yeonbu2.webp'] },
+  { date: '6.23', topic: '관리급여', org: 'APPI (Team APPI)', badge: '', pages: ['img/stmt/appi1.jpg', 'img/stmt/appi2.jpg', 'img/stmt/appi3.jpg', 'img/stmt/appi4.jpg'] },
+  { date: '6.23', topic: '관리급여', org: '대한칼텐보른-에브엔스 정형도수물리치료학회 (KEOMT)', badge: '', pages: ['img/stmt/keomt1.png', 'img/stmt/keomt2.png'] },
+  { date: '6.23', topic: '관리급여', org: '대한근골격 ESWT 물리치료연구회', badge: '', pages: ['img/stmt/eswt1.webp', 'img/stmt/eswt2.webp'] },
+  { date: '6.23', topic: '관리급여', org: '대한자세운동과학회', badge: '', pages: ['img/stmt/jase1.webp', 'img/stmt/jase2.webp', 'img/stmt/jase3.webp'] },
+  { date: '6.27', topic: '관리급여', org: '37대 전국물리치료(학)과 학생학술연구회', badge: '전국학생회', pages: ['img/stuhak1.webp', 'img/stuhak2b.webp'] },
+  { date: '12.7', topic: '의료기사법', org: '대한물리치료사협회 중앙대의원 의장단', title: '「의료기사 등에 관한 법률」 일부개정법률안 국회 법안심사제1소위원회 통과에 대한 대한물리치료사협회의 공식 입장 및 향후 대응을 촉구한다.', badge: '', pages: ['img/stmt/law01_1.webp', 'img/stmt/law01_2.webp'] },
+  { date: '12.9', topic: '의료기사법', org: '대한물리치료사협회 중앙회 감사단', title: '회원 권익 직결 법안 개정의 협의과정과 진행상황을 조속히 공개하라', badge: '', pages: ['img/stmt/law02_1.webp', 'img/stmt/law02_2.webp'] },
+  { date: '12.10', topic: '의료기사법', org: '대한물리치료사협회 회장', title: '대한물리치료사협회장 입장문', badge: '', pages: ['img/stmt/law03_1.webp', 'img/stmt/law03_2.webp'] },
+  { date: '12.10', topic: '의료기사법', org: '산업물리치료사협의회', title: '의료기사법 개정 추진에 대한 산업물리치료사협의회 지지 입장문', badge: '', pages: ['img/stmt/law04_1.webp', 'img/stmt/law04_2.webp'] },
+  { date: '12.10', topic: '의료기사법', org: '대한의료기사단체총연합회', title: '통합돌봄을 위한 의료기사법 개정을 촉구합니다', badge: '', pages: ['img/stmt/law05_1.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료사협회 중앙대의원 의장단', title: '협회장 입장문에 대한 중앙대의원 의장단 입장', badge: '', pages: ['img/stmt/law06_1.webp', 'img/stmt/law06_2.webp', 'img/stmt/law06_3.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한산전산후 및 성기능물리치료학회 (KPSPT)', title: '대한산전산후 및 성기능물리치료학회(KPSPT) 지지 입장', badge: '', pages: ['img/stmt/law07_1.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '펠빅헬스코리아 (Pelvic Health Korea)', title: '펠빅헬스코리아(Pelvic Health Korea) 지지 입장', badge: '', pages: ['img/stmt/law08_1.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료사협회 서울특별시회', title: '「의료기사 등에 관한 법률」 일부개정법률안 독소조항 시정 촉구 성명서', badge: '', pages: ['img/stmt/law09_1.webp', 'img/stmt/law09_2.webp', 'img/stmt/law09_3.webp', 'img/stmt/law09_4.webp', 'img/stmt/law09_5.webp', 'img/stmt/law09_6.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료사협회 감사단', title: '협회장 입장문에 대한 감사단 입장문', badge: '', pages: ['img/stmt/law10_1.webp', 'img/stmt/law10_2.webp', 'img/stmt/law10_3.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료과학회', title: '「의료기사 등에 관한 법률」 개정 추진에 대한 대한물리치료과학회의 지지 입장문', badge: '', pages: ['img/stmt/law11_1.webp', 'img/stmt/law11_2.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료사협회 산하 종별학회장단', title: '「의료기사 등에 관한 법률」 일부개정법률안의 조속한 국회 통과를 촉구하며', badge: '', pages: ['img/stmt/law12_1.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한림프도수치료학회 (KLMT)', title: '국민의 건강권과 림프부종 환자의 재활받을 권리, 물리치료사의 전문성을 훼손할 우려가 있는 의료기사법 개정안의 철회를 촉구한다!', badge: '', pages: ['img/stmt/law13_1.webp', 'img/stmt/law13_2.webp', 'img/stmt/law13_3.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '피티앤유 학회 (PT&U)', title: '의기법을 둘러싼 물리치료계의 분열을 멈추고, 회원들을 위한 책임과 소통의 자리로 돌아가라', badge: '', pages: ['img/stmt/law14_1.webp', 'img/stmt/law14_2.webp', 'img/stmt/law14_3.webp'] },
+  { date: '12.11', topic: '의료기사법', org: '대한물리치료사협회 14개 지부회장 일동', title: '「의료기사 등에 관한 법률」 개정안에 대한 지지와 14개 지부회장 입장문', badge: '', pages: ['img/stmt/law15_1.webp', 'img/stmt/law15_2.webp'] },
+  { date: '12.17', topic: '의료기사법', org: '대한물리치료사협회 회장', title: '감사단 입장문에 대한 협회장 입장문', badge: '', pages: ['img/stmt/law16_1.webp'] },
+  { date: '12.17', topic: '의료기사법', org: '대한물리치료사협회 회장', title: '중앙대의원의장단 2차 입장문에 대한 협회장 입장문', badge: '', pages: ['img/stmt/law17_1.webp', 'img/stmt/law17_2.webp', 'img/stmt/law17_3.webp'] },
+  { date: '12.18', topic: '의료기사법', org: '대한물리치료사협회 회장', title: '의료기사법 개정안 주요 성과 회원 안내 문자', badge: '', pages: ['img/stmt/law18_1.webp'] },
+  { date: '12.18', topic: '의료기사법', org: '전국임상물리치료사연대', title: '\'사적 모임\' 깎아내릴 시간에, 네 가지 현장 질문부터 답하십시오', badge: '', pages: ['img/stmt/law19_1.webp', 'img/stmt/law19_2.webp', 'img/stmt/law19_3.webp', 'img/stmt/law19_4.webp', 'img/stmt/law19_5.webp'] },
 ];
 
 const docs = [
@@ -532,7 +551,7 @@ ${fs.readFileSync(__dirname + '/buzz_chart.js', 'utf8')}
 ${fs.readFileSync(__dirname + '/buzz_view.js', 'utf8')}
 var SECTION_KEYS=['home','news','notice','pet','docs','stmt','opin','labor','guide'];
 function sectionFromHash(){var key=location.hash.replace(/^#/,'');return SECTION_KEYS.indexOf(key)>=0?key:'home';}
-var state={sec:sectionFromHash(),channel:'all',gmode:'clinician',gsub:0,gsec:0,gcols:2,nOpen:{},sort:{news:'new',notice:'new',stmt:'new',docs:'new'},buzzSubject:'all',buzzSelections:{},buzzPickerOpen:false,buzzKw:'',buzzView:'all4',buzzMetric:'cnt',buzzPeriod:'3개월',buzzSentCh:'community',buzzWordPeriod:'1주일',buzzEnd:'',newsN:10,imgLB:null,lb:null,laborView:'map',laborRegion:'전체',laborMapRegion:''};
+var state={sec:sectionFromHash(),channel:'all',gmode:'clinician',gsub:0,gsec:0,gcols:2,nOpen:{},sort:{news:'new',notice:'new',stmt:'new',docs:'new'},stmtTopic:'',buzzSubject:'all',buzzSelections:{},buzzPickerOpen:false,buzzKw:'',buzzView:'all4',buzzMetric:'cnt',buzzPeriod:'3개월',buzzSentCh:'community',buzzWordPeriod:'1주일',buzzEnd:'',newsN:10,imgLB:null,lb:null,laborView:'map',laborRegion:'전체',laborMapRegion:''};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function svg(inner){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" style="width:18px;height:18px">'+inner+'</svg>';}
 function isNew(a){return /(^7\\.)|(^6\\.30)/.test(a.date)||/시간 전|분 전/.test(a.ago);}
@@ -610,10 +629,10 @@ function stmtHTML(){
  function badgeH(s,blue){return s.badge?'<span style="flex:none;font-size:10px;font-weight:700;color:'+(blue?'#2f5c8f':'var(--accent)')+';background:'+(blue?'#e9f1fa':'#eeeeee')+';border-radius:5px;padding:2px 7px">'+esc(s.badge)+'</span>':'';}
  function rowH(s,i,bb){return '<a href="#" data-lb="'+i+'" style="display:flex;align-items:center;gap:15px;padding:15px 20px'+(bb?';border-bottom:1px solid #f1efe9':'')+';text-decoration:none;color:inherit">'
    +'<div style="flex:none;width:48px;text-align:center"><div style="font-family:\\'Noto Serif KR\\',serif;font-weight:700;font-size:15px">'+esc(s.date)+'</div></div>'
-   +'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:9px;flex-wrap:wrap"><h3 style="margin:0;font-weight:500;font-size:14.5px;line-height:1.5">'+esc(s.org)+'</h3>'+badgeH(s,false)+'</div>'
+   +'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:9px;flex-wrap:wrap"><h3 style="margin:0;font-weight:500;font-size:14.5px;line-height:1.5">'+esc(s.org)+'</h3>'+badgeH(s,false)+(s.title?'<div style="flex-basis:100%;margin-top:-6px;font-size:12.5px;line-height:1.5;color:var(--sub)">'+esc(s.title)+'</div>':'')+'</div>'
    +'<span style="flex:none;font-size:12.5px;font-weight:600;color:var(--sub)">성명문 →</span></a>';}
  var pinned=[],rest=[];
- DATA.stmts.forEach(function(s,i){if(s.badge==='최초'||s.badge==='전국학생회')pinned.push([s,i]);else rest.push([s,i]);});
+ DATA.stmts.forEach(function(s,i){if(state.stmtTopic&&s.topic!==state.stmtTopic)return;if(s.badge==='최초'||s.badge==='전국학생회')pinned.push([s,i]);else rest.push([s,i]);});
  var sso=(state.sort&&state.sort.stmt)||'new';rest.sort(function(a,b){var av=ymd(a[0].date),bv=ymd(b[0].date);return sso==='old'?av-bv:bv-av;});
  var pinHTML=pinned.map(function(p){return '<div style="border:2px solid #3a6ea5;border-radius:13px;overflow:hidden;margin-bottom:10px;background:#fff;box-shadow:0 2px 10px rgba(58,110,165,.12)">'
    +'<a href="#" data-lb="'+p[1]+'" style="display:flex;align-items:center;gap:15px;padding:15px 20px;text-decoration:none;color:inherit">'
@@ -621,7 +640,8 @@ function stmtHTML(){
    +'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:9px;flex-wrap:wrap"><h3 style="margin:0;font-weight:700;font-size:14.5px;line-height:1.5">'+esc(p[0].org)+'</h3>'+badgeH(p[0],true)+'</div>'
    +'<span style="flex:none;font-size:12.5px;font-weight:700;color:#2f5c8f">성명문 →</span></a></div>';}).join('');
  var restHTML='<div style="background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden">'+rest.map(function(p,k){return rowH(p[0],p[1],k<rest.length-1);}).join('')+'</div>';
- return '<div style="display:flex;margin-bottom:10px">'+sortBtn('stmt')+'</div>'+pinHTML+restHTML;
+ var topicBtns=['관리급여','의료기사법'].map(function(k){var on=state.stmtTopic===k;return '<button class="chip'+(on?' active':'')+'" data-stmt-topic="'+k+'" aria-pressed="'+on+'">'+k+'</button>';}).join('');
+ return '<div style="display:flex;gap:8px;margin-bottom:10px">'+sortBtn('stmt')+topicBtns+'</div>'+pinHTML+restHTML;
 }
 function sparkSVG(arr){if(!arr||!arr.length)return '';var w=260,h=42,n=arr.length;var pts=arr.map(function(v,i){var x=(n<2?0:(i/(n-1))*w);var y=h-3-(Math.max(0,Math.min(100,v))/100)*(h-8);return x.toFixed(1)+','+y.toFixed(1);}).join(' ');return '<svg viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" style="width:100%;height:42px;display:block"><polyline points="'+pts+'" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>';}
 function __renderD3Cloud(){var el=document.getElementById('d3cloud');if(!el)return;var CL=(window.d3&&window.d3.layout&&window.d3.layout.cloud)||(window.layout&&window.layout.cloud);if(!CL)return;var W=el.clientWidth||el.offsetWidth,H=el.clientHeight||el.offsetHeight;if(!W||!H)return;var raw;try{raw=JSON.parse(decodeURIComponent(el.dataset.w||'[]'));}catch(e){return;}if(!raw.length){el.innerHTML='';return;}var key='fg:'+W+'x'+H+':'+(el.dataset.w||'');if(window.__cloudCache&&window.__cloudCache.key===key){el.innerHTML=window.__cloudCache.svg;return;}var vals=raw.map(function(r){return r[1];}),mx=Math.max.apply(null,vals),mn=Math.min.apply(null,vals);var maxF;function fz(v){var t=(mx===mn)?1:(Math.sqrt(v)-Math.sqrt(mn))/(Math.sqrt(mx)-Math.sqrt(mn));return Math.round(13+t*(maxF-13));}function col(p){return p>0?'#8B5CF6':(p<0?'#E2403A':'#E0C04A');}function bbox(out){var a=1e9,b=-1e9;out.forEach(function(d){var hw=(''+d.text).length*d.size*0.5;if(d.x-hw<a)a=d.x-hw;if(d.x+hw>b)b=d.x+hw;});return {a:a,b:b};}var defs=[['pos',raw.filter(function(r){return r[2]>0;}),W*0.46],['neu',raw.filter(function(r){return r[2]===0;}),W*0.30],['neg',raw.filter(function(r){return r[2]<0;}),W*0.46]];var gMaxF=Math.min(46,Math.round(H*0.44)),fitc=defs.filter(function(d){return d[1].length;}).map(function(d){var bw=Math.max(40,d[2]);return Math.sqrt(0.58*bw*H/(0.75*d[1].length));});maxF=Math.max(18,Math.min.apply(null,[gMaxF].concat(fitc)));var R={},pending=0;defs.forEach(function(d){if(d[1].length)pending++;});if(!pending){el.innerHTML='';return;}function finish(){var cx=W/2,gap=14,parts=[];function emit(res,off){if(!res)return;res.out.forEach(function(d){var ax=(off+d.x).toFixed(1),ay=(H/2+d.y).toFixed(1);parts.push('<text text-anchor="middle" dy="0.32em" transform="translate('+ax+','+ay+')" font-family="Noto Sans KR, sans-serif" font-weight="'+(d.value/mx>0.5?900:700)+'" font-size="'+d.size+'" fill="'+col(d.p)+'">'+esc(d.text)+'</text>');});}var offN=cx;var posRT=R.neu?(offN+R.neu.bb.a-gap):(cx-gap/2);var offP=R.pos?(posRT-R.pos.bb.b):0;var negLT=R.neu?(offN+R.neu.bb.b+gap):(cx+gap/2);var offNg=R.neg?(negLT-R.neg.bb.a):0;if(R.pos&&offP+R.pos.bb.a<4)offP=4-R.pos.bb.a;if(R.neg&&offNg+R.neg.bb.b>W-4)offNg=W-4-R.neg.bb.b;emit(R.pos,offP);emit(R.neu,offN);emit(R.neg,offNg);var svg='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" style="display:block;">'+parts.join('')+'</svg>';window.__cloudCache={key:key,svg:svg};var e2=document.getElementById('d3cloud');if(e2)e2.innerHTML=svg;}defs.forEach(function(d){if(!d[1].length)return;var words=d[1].map(function(r){return {text:r[0],value:r[1],p:r[2],size:fz(r[1])};});CL().size([Math.max(40,d[2]),H]).words(words).padding(1).spiral('archimedean').rotate(0).font('Noto Sans KR, sans-serif').fontSize(function(w){return w.size;}).on('end',function(out){R[d[0]]={out:out,bb:bbox(out)};if(--pending===0)finish();}).start();});}
@@ -759,7 +779,7 @@ function renderLB(){
 }
 function render(){renderNav();renderCenter();renderRail();renderLB();applyHero();var _g=document.getElementById('grid'),_r=document.getElementById('rail');if(_g&&_r){var _w=(state.sec==='guide'||state.sec==='labor');_g.style.gridTemplateColumns=_w?'minmax(0,1fr)':'minmax(0,1fr) 316px';_r.style.display=_w?'none':'';}}
 document.addEventListener('click',function(e){
- var t=e.target.closest?e.target.closest('[data-nav],[data-chan],[data-gmode],[data-gsub],[data-gsec],[data-gcols],[data-nopen],[data-sort],[data-more],[data-img],[data-act],[data-lb],[data-lbx],[data-labor-view],[data-labor-map]'):null;
+ var t=e.target.closest?e.target.closest('[data-nav],[data-chan],[data-gmode],[data-gsub],[data-gsec],[data-gcols],[data-nopen],[data-sort],[data-stmt-topic],[data-more],[data-img],[data-act],[data-lb],[data-lbx],[data-labor-view],[data-labor-map]'):null;
  if(!t)return;
  if(t.hasAttribute('data-lbx')){state.lb=null;state.imgLB=null;renderLB();return;}
  if(t.hasAttribute('data-lb')){e.preventDefault();state.lb=+t.getAttribute('data-lb');renderLB();return;}
@@ -775,6 +795,7 @@ document.addEventListener('click',function(e){
  if(t.hasAttribute('data-nopen')){var ni=+t.getAttribute('data-nopen');state.nOpen[ni]=!state.nOpen[ni];renderCenter();return;}
  if(t.hasAttribute('data-more')){state.newsN=(state.newsN||10)+10;renderCenter();return;}
  if(t.hasAttribute('data-sort')){var sk=t.getAttribute('data-sort');if(state.sort)state.sort[sk]=(state.sort[sk]==='old'?'new':'old');if(sk==='news')state.newsN=10;renderCenter();return;}
+ if(t.hasAttribute('data-stmt-topic')){var tp=t.getAttribute('data-stmt-topic');state.stmtTopic=state.stmtTopic===tp?'':tp;renderCenter();return;}
  if(t.hasAttribute('data-act')){var a=t.getAttribute('data-act');
   if(a==='buzzsubject'){state.buzzSubject=t.getAttribute('data-subject');state.buzzKw='';state.buzzPickerOpen=false;}
   else if(a==='buzzview'){state.buzzView=t.getAttribute('data-view');}
